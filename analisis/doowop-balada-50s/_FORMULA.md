@@ -1,6 +1,6 @@
-# FÓRMULA — BALADA POP ROMÁNTICA / MELÓDICA (acumulada)
-Canciones analizadas: "You're Mine" (artista por confirmar).
-Género a confirmar; esta carpeta agrupa las canciones que el usuario ama POR LA MELODÍA.
+# FÓRMULA — DOO-WOP / BALADA ROMÁNTICA MELÓDICA (acumulada)
+Canciones analizadas: "We Belong Together" (Robert & Johnny, años 50; versión exacta por confirmar).
+Esta carpeta agrupa las canciones que el usuario ama POR LA MELODÍA.
 
 ## A. Principio rector
 En estas canciones **la melodía manda y la letra es mínima**. No se compite con la letra: se le da a Suno una forma de letra que sostenga una melodía pegajosa.
@@ -23,7 +23,7 @@ En estas canciones **la melodía manda y la letra es mínima**. No se compite co
 
 ## D. Plantilla de estilo para Suno (inglés, melodía primero; ajustar BPM y tema)
 ```
-Romantic pop-soul ballad, 72 BPM, 4/4, warm piano and soft clean guitar, subtle strings pad, light brushed drums, a simple unforgettable singable melody built on a short repeated hook, long held open vowels at the end of each phrase, call-and-answer repeated phrases, a stuttered echo on the key word of the final chorus, young male lead David, neutral Latin Spanish accent, tender intimate voice, natural vibrato, no falsetto, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
+1950s doo-wop slow ballad, 12/8 triplet feel, 54 BPM, soft piano rolling triplets, gentle upright bass, light brushed drums, warm vintage tape production with sparse arrangement, a simple unforgettable singable melody built on a short repeated hook, long held open vowels at the end of each phrase, call-and-answer repeated phrases, a stuttered echo on the key word of the final chorus, young male lead David, neutral Latin Spanish accent, tender intimate voice, natural vibrato, no falsetto, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
 ```
 - Para melodía "mucho más pegajosa", añadir: "hook-driven, earworm chorus, stepwise memorable motif, sing-along".
 
@@ -31,4 +31,4 @@ Romantic pop-soul ballad, 72 BPM, 4/4, warm piano and soft clean guitar, subtle 
 Frases de postal, sin detalle, sin giro, líneas de largo distinto entre sí, paréntesis, armonías, coros extra.
 
 ## F. PENDIENTE (completar cuando haya título/artista o descripción)
-BPM real, tonalidad, contorno de la melodía, rango, si hay falsete/melisma, producción exacta.
+BPM real y versión exacta (Robert & Johnny vs otra), tonalidad, contorno de la melodía, rango, si hay falsete/melisma, producción exacta.

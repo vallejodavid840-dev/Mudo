@@ -65,7 +65,7 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Recordar las canciones analizadas: el índice está en `analisis/INDEX.md` y la fórmula de cada género en `analisis/<genero>/_FORMULA.md`. Leerlos antes de componer.
 - Cuando termines de guardar un análisis, AVISA al usuario con claridad que ya quedó guardado (y en qué archivos) para que mande la siguiente letra.
 - Adaptar siempre al español latino neutro y a las reglas de Suno (8 sílabas parejas, sin paréntesis, sin gritos, sin intro/outro).
-- Géneros ya analizados: crunk (Act A Fool).
+- Géneros ya analizados: crunk (Act A Fool, ritmo), doo-wop 50s (We Belong Together, melodía).
 
 ### REGLA CLAVE: identificar POR QUÉ se ama la referencia (dicho por el usuario)
 - Antes de analizar, decidir y declarar el **veredicto**: ¿la referencia vale por el **RITMO/estilo**, por la **MELODÍA**, por la **LETRA** o por una mezcla? Si el usuario lo dice, manda lo que diga. Si no lo dice, deducirlo y confirmarlo.

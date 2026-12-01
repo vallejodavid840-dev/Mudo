@@ -1,7 +1,9 @@
-# "You're Mine" (título/artista por confirmar — el usuario no los dio)
+# "We Belong Together" (el usuario recuerda ese título; la letra pegada empieza con "You're mine")
+
+> **Identificación:** una búsqueda web asocia estas frases con "We Belong Together" de **Robert & Johnny** (doo-wop, finales de los 50; también existe una versión de Ritchie Valens). Dato de sitios de letras, sin verificar el año ni qué versión escuchó el usuario → PENDIENTE confirmar. NO es la de Mariah Carey (otra letra).
 
 > **VEREDICTO DEL USUARIO: la LETRA es mala; la MELODÍA es lo TOP ("ufff"), y es una canción amada y querida.** Todo el análisis se pesa hacia MELODÍA (+ gancho vocal). Ritmo = secundario. Letra = solo se estudia su forma, no su calidad.
-> **Límite honesto:** solo tengo el texto. No puedo oír la melodía. Lo de abajo es lo que el TEXTO delata de la melodía (forma de frases, repetición, vocales, acentos). Notas de oído (BPM, contorno, tono) quedan "~" o "PENDIENTE" hasta que el usuario confirme título/artista o describa cómo suena. No adivino artista ni año.
+> **Límite honesto:** solo tengo el texto. No puedo oír la melodía. Lo de abajo es lo que el TEXTO delata de la melodía (forma de frases, repetición, vocales, acentos) + lo típico del doo-wop de los 50. Notas de oído (BPM, contorno, tono) quedan "~" o "PENDIENTE" hasta que el usuario confirme la versión o describa cómo suena.
 
 ## 0. Por qué la querrían tanto (hipótesis desde el texto)
 1. Casi no hay letra: ~20 líneas con 3 ideas ("eres mía", "nos pertenecemos", "para siempre"). La melodía queda sola al frente.
@@ -10,9 +12,10 @@
 4. **Tartamudeo/eco como gancho vocal** ("al-al-always", "Etern-ternity"): la voz repite la sílaba como si fuera un instrumento.
 5. Finales de frase en vocales largas y abiertas ("to-geth-er", "e-ter-ni-ty", "me", "be", "mine") → notas largas sostenidas, ideales para lucir la voz y para que el público las cante.
 
-## 1. Género (a confirmar)
-- Por lenguaje y forma: **balada pop-soul romántica de estribillo repetitivo** (feel retro tipo promesa eterna). PENDIENTE confirmar subgénero con título/artista.
-- Tempo: ~lento/medio (60–90 BPM) por la cantidad de notas largas deducidas del texto. PENDIENTE.
+## 1. Género
+- **Doo-wop / balada R&B de los años 50** (~confirmado por la identificación, versión exacta PENDIENTE).
+- Rasgos típicos del género (no medidos aquí): tempo muy lento con **sensación de 12/8 (tresillos)**, ~50–60 BPM; piano tocando tresillos seguidos, bajo suave, batería de escobillas; voces de acompañamiento tipo "ooh/doo-wop" (en nuestras canciones NO se usan: regla "sin coros"). Producción cálida, vieja y escasa.
+- El tartamudeo "al-al-always / etern-ternity" es una marca clásica de la época.
 
 ## 2. MELODÍA (lo más importante)
 ### 2.1 Qué dice el texto sobre la melodía (inferido)
