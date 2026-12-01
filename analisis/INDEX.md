@@ -11,5 +11,6 @@
 | Rap pop ligero (Bronx) | GANCHO + FLOW + HUMOR | `rap-pop-bronx/_FORMULA.md` | `rap-pop-bronx/big-guy.md` (Ice Spice) |
 | Reggaetón pop tropical (ES) | GANCHO + RITMO + DOBLES SENTIDOS | `reggaeton-pop/_FORMULA.md` | `reggaeton-pop/agua.md` (Tainy y J Balvin) |
 | Soul pop Motown / vuelta a casa | GANCHO + HISTORIA + SKIT de amigos | `soul-pop-motown/_FORMULA.md` | `soul-pop-motown/goin-back-to-indiana.md` (Jackson 5, ≈1970–71) |
+| Hip hop minimalista / jefe tranquilo | RITMO (espacio) + HOOK de plantilla | `hiphop-minimalista/_FORMULA.md` | `hiphop-minimalista/drop-it-like-its-hot.md` (Snoop Dogg, 2004) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
