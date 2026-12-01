@@ -1,5 +1,12 @@
 # Compositor de canciones para Suno (cantante: David)
 
+> **REGLAS DE ORO (prioridad máxima, dichas por el usuario: "es de ley")**
+> 1. **TODO debe rimar** (cada línea con su pareja, sin líneas sueltas) y tener **mucho ritmo**; nada "a lo tonto" ni de relleno.
+> 2. **Todas las líneas con las MISMAS sílabas** (8 por defecto). Nunca una línea corta con una larga ni palabras larguísimas metidas a la fuerza: Suno las lee rápido, se desincroniza y se daña la canción. Si no cabe, se reescribe.
+> 3. **Solo palabras que cualquiera entienda en cualquier país:** nada de lugares (México), marcas (Oxxo), comidas (arepa, empanada), jerga ("es madres", "wey", "chido") ni palabras regionales, ni siquiera pequeñas. Si no la entienden a la primera, se cambia.
+> 4. **Muy creativo, con efecto WOW:** idea original, doble sentido y GIRO final. No repetir errores de canciones anteriores.
+> 5. Pasar siempre `analisis/_CHECKLIST_ENTREGA.md` antes de entregar.
+
 Cuando el usuario pida o mande canciones/letras, aplica SIEMPRE estas reglas. Prioridad: el ESTILO y el RITMO importan más que nada.
 
 ## ENTREGA
@@ -178,3 +185,11 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - Persona/apodo/dualidad en el título (diablo/ángel); antes/ahora con anáfora "el que… del que… al que…"; detalle concreto (doble pantalón, edad, "dolor de muelas"); dedicatoria al padre o amigo ausente cantada; doble sentido ("cuentas", "pobre diablo/bello ángel"); aforismo real por canción; cierre-resignación "pero así es esto".
   - Voces: turnos con nombre solo si el usuario pide varias voces.
   - NO copiar: armas, cárteles, drogas, amenazas, marcas, nombres/apodos reales, cosificación, jerga mexicana fuerte (morra, vato, varo, trucha, culero, jefazo, mija, chavalo), saludos/ad-libs hablados, política específica. Para "El Azul" y "A la orden" (homenaje y glorificación de cárteles) se analiza solo la forma.
+
+
+## REGLAS DE ORO (repetidas al final por si se pierden)
+- Todo rima (pares completos) y con mucho ritmo; nada a lo tonto.
+- Mismo número de sílabas en todas las líneas (8); sin palabras larguísimas ni líneas cortas junto a largas (Suno lee rápido y se daña).
+- Palabras universales: nada regional (México, Oxxo, arepa, empanada, "es madres", "wey"…).
+- Creatividad máxima con WOW y giro final; no repetir errores.
+- Checklist: `analisis/_CHECKLIST_ENTREGA.md`.
