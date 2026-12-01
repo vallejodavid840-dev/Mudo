@@ -84,3 +84,8 @@
 
 ## 8. Fórmula reutilizable (técnicas)
 Ver `analisis/crunk/_FORMULA.md` (acumulada y adaptada al español + Suno).
+
+## 9. HISTORIA Y COHERENCIA (añadido)
+- Narrador: el rapero, en primera persona. Destinatario: el club/el público. Situación: noche de fiesta con alcohol y dinero.
+- NO hay historia: es pura vibra de fiesta. El verso 2 se desvía a una pelea sin conexión. Coherencia baja (a propósito del género).
+- Para nosotros: mantener un solo tema por canción y un "tú" claro (ver `analisis/_REGLAS_HISTORIA.md`).

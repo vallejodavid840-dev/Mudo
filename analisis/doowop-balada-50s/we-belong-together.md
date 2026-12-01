@@ -82,3 +82,8 @@ No se puede deducir del texto. Para completar: título + artista, o que el usuar
 
 ## 8. Fórmula reutilizable
 Ver `analisis/doowop-balada-50s/_FORMULA.md`.
+
+## 9. HISTORIA Y COHERENCIA (añadido)
+- Narrador: un enamorado, en primera persona. Destinatario: su pareja ("tú eres mía").
+- Situación: declaración y promesa de pertenencia eterna. Sin conflicto ni detalle concreto: es una postal.
+- Coherencia: perfecta pero vacía (una sola idea). Para nosotros: conservar la repetición melódica pero rellenarla con detalles reales y giro (ver `analisis/_REGLAS_HISTORIA.md`).

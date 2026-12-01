@@ -3,3 +3,6 @@
 |---|---|---|---|
 | Crunk | RITMO / estilo | `crunk/_FORMULA.md` | `crunk/act-a-fool.md` (Three 6 Mafia ft. Lil Jon, 2006) |
 | Doo-wop / balada 50s | MELODÍA | `doowop-balada-50s/_FORMULA.md` | `doowop-balada-50s/we-belong-together.md` (Robert & Johnny, versión por confirmar) |
+| Rock/pop de carretera | GANCHO + ESTILO + HISTORIA | `rock-pop-carretera/_FORMULA.md` | `rock-pop-carretera/life-is-a-highway.md` (Tom Cochrane 1991 / Rascal Flatts 2006) |
+
+Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).

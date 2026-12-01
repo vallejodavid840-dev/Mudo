@@ -73,3 +73,10 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Si la canción es "amada y querida", sacar todo lo que explique por qué pega.
 - Si solo hay texto y no se puede oír, decirlo con honestidad, inferir lo posible desde el texto y pedir título/artista o descripción; nunca inventar artista, año, BPM o tono.
 - Géneros/analizados: ver `analisis/INDEX.md`.
+
+### REGLA: HISTORIA Y COHERENCIA (dicho por el usuario)
+- La historia importa: las letras que yo componga NO deben parecer raras ni "historias fantasiosas".
+- Todo análisis de referencia debe llevar la sección "HISTORIA Y COHERENCIA" (narrador, destinatario, situación, progresión por bloques, familia de imágenes, detalles concretos, defectos).
+- Antes de entregar una canción, pasar el checklist de `analisis/_REGLAS_HISTORIA.md`.
+- Compatibilidad: sigue valiendo "no canciones tipo cuento largo": pedir coherencia, no narración.
+- Géneros analizados añadidos: rock/pop de carretera (Life Is a Highway).
