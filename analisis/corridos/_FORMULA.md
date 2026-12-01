@@ -34,3 +34,40 @@ Nombres reales, lugares muy locales, regionalismos fuertes, armas con apología,
 ```
 Romantic Mexican corrido tumbado, 98 BPM, 4/4, warm bajo quinto strumming, bright requinto melody, deep tuba bass, crisp snare, tender melancholic mood, evenly sized octosyllabic phrases, young male lead David, neutral Latin Spanish accent, soft sincere voice, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
 ```
+
+## K. TUMBADO 2019–2024 (Natanael Cano, Peso Pluma, Eslabón Armado, Junior H, Santa Fe Klan): GUÍA CLAVE
+Canciones añadidas: "Soy el diablo" (2019), "Hollywood", "Nueva vida" (2023), "Ella baila sola" (2023, parcial), "AMG" (2023), "El Azul" (2023), "A la orden" (2024), "Mi bello ángel" (2023).
+Género favorito del usuario: aplicar esto antes de componer cualquier corrido o tumbado.
+
+### K1. Métrica
+- **Línea larga = dos hemistiquios de 8 con rima interna y final** (ej. 16 = 8+8; "Muy bueno para las cuentas | todo apunto en la libreta"). En Suno: **cada hemistiquio es una línea de 8** y el par rima completo (AABB o AAAA).
+- Algunas canciones usan líneas de 13–14 (7+7) o 10–12. Siempre se parte en mitades de 8 para Suno.
+### K2. Dos moldes de rima
+- **Tirada monorrima / cuarteta AAAA:** 4–8 líneas que terminan en el mismo sonido (-ado, -ón, -or, -ita, -ivo, "e-a"). Compatible con la regla del usuario (los pares riman completo).
+- **Pareados AABB perfectos** con una cadena de 3 dentro del coro (persona / ilusiona / emociona).
+- **Rima de infinitivos** en el coro (dormir / rendir / sobrevivir) y de **gerundios** (pensando / rolando / paseando).
+### K3. Estructura
+`Verso (tirada) → Coro corto → Verso (tirada) → Coro → [Saludo/dedicatoria] → Coro final con giro`
+- Algunos temas son una sola tirada sin coro (Soy el diablo). El "coro" lo hace la rima repetida.
+### K4. Persona en el título
+- "Soy el diablo", "El Azul", "Mi bello ángel": un apodo o un par de opuestos (diablo / ángel) con doble sentido. Para nosotros: apodo con humor, **sin glorificar violencia**.
+### K5. Antes / ahora con anáfora
+- "El vago que todos vieron pa' abajo, el que vestía prendas usadas, del que todos se burlaron, al que todos humillaban… hoy me hice muy respetado". 4 cláusulas "el que/del que/al que" + remate.
+### K6. Detalles reales concretos
+- "Doble pantalón para aguantar los cintarazos" (humor y dolor), "veintitrés y ya ando de arriba pa' abajo", "perdón a mis jefecitos por ser un dolor de muelas", "no soy un vato que tiene varo, pero te cumplo todo".
+### K7. Dedicatoria al padre/amigo ausente
+- "El viejo en el cielo siempre ha de guiarme" + saludo hablado "Hasta el cielo, viejo". En Suno: una línea cantada, no un tag hablado.
+### K8. Observaciones reales
+- "Te sobran las amistades cuando saben que hay dinero", "el tiempo es muy sabio y responde preguntas", "la hierba mala nunca se muere". Una por canción.
+### K9. Doble sentido
+- "Cuentas" (dinero / deudas), "pobre diablo / bello ángel", "cielo / infierno / abismo". Elegir una palabra de doble lectura y cuidar que Suno la cante claro.
+### K10. Voces y turnos
+- El original reparte la canción entre 2–3 cantantes que se pasan el turno nombrándose ("Así nomás, compa Nata"). Con **solo David** no hay turnos; si el usuario pide varias voces (como "Ni el Presidente"), los turnos se escriben con etiquetas [Verse 1 - Male lead / Voice 2 / …] y el pase del turno **cantado dentro de las 8 sílabas**.
+### K11. Instrumentación y ritmo (para el prompt de estilo)
+- Bajo sexto/bajo quinto + requinto + tuba o bajo; base ligera de trap/808 opcional; ~95–105 BPM; guitarras acústicas; voz juvenil. Tempo fijo.
+### K12. Qué NO se copia (reglas del usuario)
+- Armas, cárteles, amenazas, drogas, marcas (Mercedes, Nike, Rolls-Royce, Beretta), nombres reales o de apodos, saludos y ad-libs hablados ("Pura Doble P", "Chau", "Ay ay"), jerga mexicana fuerte (morra, vato, varo, trucha, cabrones, culero, jefazo, mija, chavalo), cosificación, política específica, lugares reales (Hollywood, Mazatlán, Matamoros). Usar español neutro y humor.
+### K13. Plantilla de estilo para Suno (inglés)
+```
+Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars with a bright requinto lead, deep tuba-like bass, light trap hi-hats and soft 808 undertone, steady relaxed groove, evenly sized octosyllabic phrases with strong rhyme, confident youthful mood, young male lead David, neutral Latin Spanish accent, natural warm voice, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
+```

@@ -171,3 +171,10 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - NO copiar: nombres reales y política específica (Operación Cóndor, Maradona, García Márquez), drogas, violencia gráfica, estigma de enfermedad mental, daño a animales, mezcla de idiomas, "mija/no está pelada/chavalo".
 - Si el usuario pega solo el título de una canción (sin letra), NO inventar la letra: anotarla en `analisis/_PENDIENTES.md` y pedirla.
 - Géneros añadidos: rap latino alternativo; corridos ampliado (tumbado romántico).
+
+- **CORRIDOS TUMBADOS (género favorito del usuario) — lote de 8: Soy el diablo, Hollywood, Nueva vida, Ella baila sola (parcial), AMG, El Azul, A la orden, Mi bello ángel.** Guía completa en `analisis/corridos/_FORMULA.md` sección K. Resumen operativo:
+  - Línea larga = dos hemistiquios de 8 con rima interna y final; en Suno cada hemistiquio es una línea de 8.
+  - Dos moldes de rima: tirada monorrima / cuarteta AAAA (compatible con la regla de pares completos) y pareados AABB con cadena de 3 en el coro; rima de infinitivos (dormir/rendir/sobrevivir) y de gerundios.
+  - Persona/apodo/dualidad en el título (diablo/ángel); antes/ahora con anáfora "el que… del que… al que…"; detalle concreto (doble pantalón, edad, "dolor de muelas"); dedicatoria al padre o amigo ausente cantada; doble sentido ("cuentas", "pobre diablo/bello ángel"); aforismo real por canción; cierre-resignación "pero así es esto".
+  - Voces: turnos con nombre solo si el usuario pide varias voces.
+  - NO copiar: armas, cárteles, drogas, amenazas, marcas, nombres/apodos reales, cosificación, jerga mexicana fuerte (morra, vato, varo, trucha, culero, jefazo, mija, chavalo), saludos/ad-libs hablados, política específica. Para "El Azul" y "A la orden" (homenaje y glorificación de cárteles) se analiza solo la forma.

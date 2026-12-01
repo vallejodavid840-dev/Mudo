@@ -3,3 +3,5 @@
 |---|---|---|
 | "Muerte en Hawaii" (Calle 13) | La letra | El usuario pegó solo el título y el artista. No analizar de memoria ni inventar la letra: pedirla. |
 | Bloque "Yo he peleado con cocodrilos…" | Título y artista | Venía pegado a continuación de "Latinoamérica"; se analizó como bloque aparte dentro de `rap-latino-alternativo/latinoamerica.md`. |
+| "Ella baila sola" (Eslabón Armado y Peso Pluma) | El estribillo con el título | La letra pegada (dos veces) trae solo los versos; falta el coro. |
+| "Hollywood" | Artista y año | El tag hablado cita a Estevan Plazola y Rancho Humilde; confirmar si es el artista o un productor/presentador. |
