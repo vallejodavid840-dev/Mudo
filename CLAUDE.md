@@ -128,3 +128,17 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - NO copiar: nombres reales/apodos de artistas, tags, ad-libs entre paréntesis, jerga muy local (petete, motete, guayar, agüite…), marcas, misoginia, glorificación de armas, outro hablado.
   - Géneros añadidos: jazz-funk soul, hip hop confesional, corridos, reggaetón romántico, reggaetón clásico/perreo.
 - Si el usuario manda varias canciones en un mensaje (aunque diga "algunas"), analizar y guardar TODAS, agrupadas por género, e indicar cuántas llegaron.
+
+- Aprendizajes (lote de 8: Su nombre en mi cuaderno, Que nadie sepa mi sufrir, 17 años, Te quiero, Te amo tanto, Luna, Tú me pides que te olvide, En algún lugar):
+  - OBJETO COTIDIANO + CAUSA CONCRETA como eje de una canción romántica ("su nombre en mi cuaderno", "la cambiaron de escuela") vence a los clichés.
+  - Marco "dile a [mensajero] que…" (la Luna): dictar un mensaje a un objeto; cambiarlo por algo cotidiano y gracioso.
+  - Consejo entre amigos con credencial ("también me pasó a mí"); solo David (sin segunda voz salvo que el usuario la pida).
+  - Ángulo de letra distinto: el motivo para el silencio ("que nadie sepa mi sufrir") en vez de "ven, te extraño".
+  - Título como CITA de lo que dijo la otra persona ("Tú me pides que te olvide") + respuesta.
+  - OCTOSÍLABO con rima asonante/consonante = la medida del usuario también en la balada clásica española.
+  - Llamada-respuesta con eco de dato concreto (edad, número) dentro de la línea, sin paréntesis; apertura a un compa ("Amigo, ¿sabes?").
+  - Estrofa-refrán de paradoja + un solo lugar con detalles reales + giro final de una línea (En algún lugar).
+  - Vocalise ("na-na-na"/"la-la-la") como hook melódico, puesto a mitad de canción.
+  - EVITAR: narrar la escena paso a paso ("le tomo la mano… empieza a temblar"); tags de producción ("Romantic style in the world"); "why" por "y"/faltas de ortografía; "lucero", "aire vital", "sin ti no respiro"; el ángulo "amo su inocencia" de una menor dicho por un adulto (en adaptaciones, personajes de la misma edad o sin edad).
+  - Nombres artísticos con palabras ofensivas: referirse al artista como "N." y no repetirlo.
+  - Géneros añadidos: cumbia, balada romántica clásica, pop-rock español acústico; reggaetón romántico ampliado (2007–2010).

@@ -31,3 +31,13 @@ Romantic reggaeton, 90 BPM, 4/4, soft dembow groove, warm bouncy bass, gentle pi
 ```
 ## L. NO hacer
 Clichés románticos, anglicismos ("baby"), ad-libs/tags entre paréntesis, cambio de persona, largos desiguales, coro final idéntico sin giro.
+
+## M. AÑADIDO CON "Su nombre en mi cuaderno", "Te quiero", "Te amo tanto" y "Luna" (reggaetón romántico 2007–2010)
+Canciones añadidas: "Su nombre en mi cuaderno" (Makano ft. Josenid, 2010), "Te quiero" (Flex, 2007), "Te amo tanto" (N., 2009), "Luna" (N., 2007).
+- **Objeto cotidiano como eje + causa concreta de la separación** ("su nombre en mi cuaderno", "la cambiaron de escuela"): lo más fuerte del grupo. Prioridad sobre clichés.
+- **Marco "dile a [mensajero] que…"** (la Luna): dictar un mensaje a un objeto/personaje; anáfora "dile que…" ×3. Cambiar la Luna por algo cotidiano y gracioso (el viento, el cartero, el audio de WhatsApp, una paloma, el taxi).
+- **Consejo entre amigos** ("también me pasó a mí, no te vas a morir"): credencial del consejero + promesa de que pasa. Solo David: puede hablarle a "un compa" en el verso sin segunda voz.
+- **Mono-rima -ar de 4** (besar/abrazar/soñar/suspirar) y **cadena con pronombre** (abrazarte/cantarte/enamoraste) = rima de bolsillo para cualquier verso de 4 líneas.
+- **Hook de una idea** de 5–8 sílabas, repetido: "Te amo tanto".
+- **Evitar:** tags de producción ("Romantic style in the world"), "baby/lady", "why" por "y", faltas de ortografía, "lucero", "aire vital", "sin ti no respiro", "mi vida quiere terminar".
+- **Voz:** solo David; nada de interjecciones a coro ("lo estás queriendo"), ni "uoh" de relleno (si hace falta un sonido, "ay" dentro del conteo).

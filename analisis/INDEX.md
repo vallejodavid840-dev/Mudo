@@ -18,7 +18,10 @@
 | Jazz-funk / soul soleado | VIBE + MANTRA | `jazz-funk-soul/_FORMULA.md` | `jazz-funk-soul/everybody-loves-the-sunshine.md` (Roy Ayers, ≈1976) |
 | Hip hop confesional / nostalgia | HISTORIA + MARCO cotidiano | `hiphop-confesional/_FORMULA.md` | `hiphop-confesional/talking-to-my-diary.md` (Dr. Dre, 2015) |
 | Corridos (tumbado / homenaje) | HISTORIA + VOZ DEL DIFUNTO + skit | `corridos/_FORMULA.md` | `corridos/siempre-clave.md` (Clave 702 y T3R Elemento, 2020) |
-| Reggaetón romántico / desamor (ES) | MELODÍA + GANCHO + CONCEPTO/HUMOR | `reggaeton-romantico/_FORMULA.md` | `reggaeton-romantico/todavia.md` (La Factoria); `llamado-de-emergencia.md` (Daddy Yankee); `ayer-la-vi.md` (Don Omar); `igual-que-ayer.md` (R.K.M & Ken-Y) |
+| Reggaetón romántico / desamor (ES) | MELODÍA + GANCHO + CONCEPTO/HUMOR | `reggaeton-romantico/_FORMULA.md` | `reggaeton-romantico/todavia.md` (La Factoria); `llamado-de-emergencia.md` (Daddy Yankee); `ayer-la-vi.md` (Don Omar); `igual-que-ayer.md` (R.K.M & Ken-Y); `su-nombre-en-mi-cuaderno.md` (Makano, 2010); `te-quiero.md` (Flex, 2007); `te-amo-tanto.md` (2009); `luna.md` (2007) |
 | Reggaetón clásico / perreo (Luny Tunes) | RITMO + CONCEPTO cómico + RIMA mono | `reggaeton-perreo-clasico/_FORMULA.md` | `reggaeton-perreo-clasico/agarrala.md` (Trebol Clan, 2004); `noche-de-entierro.md` (Luny Tunes con varios, ≈2005) |
+| Cumbia romántica / sonidera | MELODÍA + GANCHO llamada-respuesta | `cumbia/_FORMULA.md` | `cumbia/que-nadie-sepa-mi-sufrir.md` (La Sonora Dinamita); `cumbia/17-anos.md` (Los Ángeles Azules, 1999) |
+| Balada romántica clásica (octosílabos) | MELODÍA + MÉTRICA 8 | `balada-romantica-clasica/_FORMULA.md` | `balada-romantica-clasica/tu-me-pides-que-te-olvide.md` (Leo Dan, 1973) |
+| Pop-rock español acústico | ATMÓSFERA + IMÁGENES + GIRO | `pop-rock-espanol/_FORMULA.md` | `pop-rock-espanol/en-algun-lugar.md` (Duncan Dhu) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
