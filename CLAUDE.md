@@ -59,3 +59,10 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - **Recursos de letra:** doble sentido, punchlines, humor, detalles concretos, giro final, repetición del gancho.
 - **Vocabulario y temas:** palabras típicas, tono, ángulo, nivel de crudeza.
 - **Fórmula reutilizable:** qué copiar como técnica y qué evitar para no repetir molde.
+
+### Reglas extra del protocolo (dichas por el usuario)
+- La letra de la referencia puede ser mala: lo que importa es el ESTILO y el RITMO. Analizar el ritmo al máximo detalle y listar los defectos de letra como "NO copiar".
+- Recordar las canciones analizadas: el índice está en `analisis/INDEX.md` y la fórmula de cada género en `analisis/<genero>/_FORMULA.md`. Leerlos antes de componer.
+- Cuando termines de guardar un análisis, AVISA al usuario con claridad que ya quedó guardado (y en qué archivos) para que mande la siguiente letra.
+- Adaptar siempre al español latino neutro y a las reglas de Suno (8 sílabas parejas, sin paréntesis, sin gritos, sin intro/outro).
+- Géneros ya analizados: crunk (Act A Fool).
