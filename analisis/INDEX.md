@@ -15,5 +15,10 @@
 | Hip hop party / boom bap festivo | GANCHO que mueve + COMPARACIONES-CHISTE | `hiphop-party-boombap/_FORMULA.md` | `hiphop-party-boombap/jump-around.md` (House of Pain, 1992) |
 | Rock himno de estadio (balada y arena) | MELODÍA/HIMNO + RITMO de pisotón | `rock-himno-estadio/_FORMULA.md` | `rock-himno-estadio/we-are-the-champions.md` (Queen, 1977); `rock-himno-estadio/eye-of-the-tiger.md` (Survivor) |
 | Synth-pop / new wave | ESTILO/ATMÓSFERA + título-mantra | `synthpop-newwave/_FORMULA.md` | `synthpop-newwave/everybody-wants-to-rule-the-world.md` (Tears for Fears, ≈1985) |
+| Jazz-funk / soul soleado | VIBE + MANTRA | `jazz-funk-soul/_FORMULA.md` | `jazz-funk-soul/everybody-loves-the-sunshine.md` (Roy Ayers, ≈1976) |
+| Hip hop confesional / nostalgia | HISTORIA + MARCO cotidiano | `hiphop-confesional/_FORMULA.md` | `hiphop-confesional/talking-to-my-diary.md` (Dr. Dre, 2015) |
+| Corridos (tumbado / homenaje) | HISTORIA + VOZ DEL DIFUNTO + skit | `corridos/_FORMULA.md` | `corridos/siempre-clave.md` (Clave 702 y T3R Elemento, 2020) |
+| Reggaetón romántico / desamor (ES) | MELODÍA + GANCHO + CONCEPTO/HUMOR | `reggaeton-romantico/_FORMULA.md` | `reggaeton-romantico/todavia.md` (La Factoria); `llamado-de-emergencia.md` (Daddy Yankee); `ayer-la-vi.md` (Don Omar); `igual-que-ayer.md` (R.K.M & Ken-Y) |
+| Reggaetón clásico / perreo (Luny Tunes) | RITMO + CONCEPTO cómico + RIMA mono | `reggaeton-perreo-clasico/_FORMULA.md` | `reggaeton-perreo-clasico/agarrala.md` (Trebol Clan, 2004); `noche-de-entierro.md` (Luny Tunes con varios, ≈2005) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).

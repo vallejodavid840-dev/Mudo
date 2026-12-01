@@ -114,3 +114,17 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - NO copiar: misoginia, violencia, marcas, celebridades, referencias de nicho, anglicismos.
   - Géneros añadidos: hip hop party boom bap, rock himno de estadio, synth-pop new wave.
 - Si el usuario dice "te mandé N" y llegan más o menos, analizar todas las que lleguen e indicar cuántas llegaron.
+
+- Aprendizajes (lote de 9: Everybody Loves the Sunshine, Talking to My Diary, Siempre Clave, Todavía, Llamado de emergencia, Agárrala, Noche de entierro, Ayer la vi, Igual que ayer):
+  - REGGAETÓN/ESPAÑOL — cadenas de rima propias del idioma: gerundios (-ando/-endo), pronombre enclítico (-te/-me: esperándote/besarte), mono-rima de 4+ en un solo sonido (-ón, -ía, -ella, -ela). Rima limpia y palabras comunes.
+  - Metáfora única llevada al máximo con doble sentido pícaro (Llamado de emergencia = urgencias médicas; camilla ↔ camita). Es el recurso más afín al estilo crudo-chistoso del usuario.
+  - Concepto-título con doble sentido ("noche de entierro" = fiesta que entierra la relación) y tres preguntas + revelación (el remate es el giro, sin nombres de artistas).
+  - Apertura por escena con marca de tiempo o rumor ("Ayer la vi por ahí…", "Me dijeron que te vieron…").
+  - Paradoja emocional ("no vuelvas aunque te quiero"); palabra-ancla larga en el coro ("Todavía").
+  - CORRIDOS — estribillo en la voz del que se fue (cambio de persona deliberado), biografía concreta y corta, modismo ("contar los enemigos con la mano"), saludos hablados a mitad (skit de compas); métrica: 12 (6+6) y 16 (8+8) → partir en 8.
+  - HIP HOP CONFESIONAL — marco-objeto cotidiano ("hablar con mi diario sin tinta"), inversión con juego de palabras ("fui X, por eso nunca hago X"), gratitud concreta, hook con tartamudeo.
+  - MANTRA — una sola imagen, variación mínima por sustitución de un verbo, línea-respiro ×4, pero con detalle real (nunca "cosas y flores").
+  - Cuidar la coherencia de persona (no mezclar ella/usted/tú) y evitar clichés de cuento (flor, doncella, castillo, estrella).
+  - NO copiar: nombres reales/apodos de artistas, tags, ad-libs entre paréntesis, jerga muy local (petete, motete, guayar, agüite…), marcas, misoginia, glorificación de armas, outro hablado.
+  - Géneros añadidos: jazz-funk soul, hip hop confesional, corridos, reggaetón romántico, reggaetón clásico/perreo.
+- Si el usuario manda varias canciones en un mensaje (aunque diga "algunas"), analizar y guardar TODAS, agrupadas por género, e indicar cuántas llegaron.
