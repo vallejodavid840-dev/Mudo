@@ -16,3 +16,8 @@ Dicho por el usuario: la historia importa; las letras NO deben parecer raras ni 
 
 ## Cómo se aplica en cada análisis de referencia
 Todo análisis debe incluir la sección "HISTORIA Y COHERENCIA": narrador, destinatario, situación, progresión bloque por bloque, familia de imágenes, detalles concretos, defectos de coherencia. Si la canción no tiene historia (p. ej. puro ritmo/fiesta), decirlo y no inventarle una.
+
+## Contraejemplos guardados (lo que NO se debe producir)
+- **"Ocean Man" (Ween):** pareados intercambiables sin progresión, palabras inventadas ("oberman"), personajes que cambian (hombre del mar → hombre bronceado → hombre niño), frases sin sentido ("la corteza de un hombre bronceado embebida por la arena"). Solo funciona como broma musical. En nuestras canciones: sentido real, narrador y destinatario claros.
+- **"Accidentally in Love":** cambio de persona (ella/tú/ella) e imágenes sueltas.
+- **"Act A Fool":** salto de la fiesta a la pelea sin conexión.
