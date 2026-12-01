@@ -81,4 +81,4 @@ No se puede deducir del texto. Para completar: título + artista, o que el usuar
 (Sin embargo: **esa repetición es la que carga la melodía**; la solución nuestra es repetir con detalles reales y meter el giro, no quitar la repetición.)
 
 ## 8. Fórmula reutilizable
-Ver `analisis/balada-pop-romantica/_FORMULA.md`.
+Ver `analisis/doowop-balada-50s/_FORMULA.md`.
