@@ -21,3 +21,11 @@ Classic Latin romantic ballad, 66 BPM, 4/4, warm nylon-string guitar and soft pi
 ```
 ## H. NO hacer
 Abstracciones, frases hechas, lenguaje arcaico, largos desiguales, coro final idéntico sin giro.
+
+## K. AÑADIDO CON "Un beso y una flor" (Nino Bravo, 1972)
+- **Lista-como-equipaje con contraste:** enumerar 4–5 cosas pequeñas ("un beso, una flor, un te quiero, una caricia, un adiós") como equipaje ligero y chocarlas con "las penas pesan". En español: lista de objetos reales y pequeños (una llave, un chicle, un boleto) frente a algo pesado.
+- **Tag corto de 4 sílabas repetido** al final de cada bloque ("lejos de aquí"). En Suno: dentro de las 8 sílabas, no como línea suelta.
+- **Promesa con tiempo corto:** "mañana volveré": una promesa con fecha concreta, no "para siempre".
+- **Aforismo final:** "lo querido siempre queda atrás": frase simétrica. Con humor: "lo bueno siempre se acaba cuando llega la cuenta".
+- **Rima encadenada en -í/-é** en el verso (ti / aquí / jardín; iré / partiré).
+- **Estilo:** balada épica con orquesta, ~75 BPM, voz potente.

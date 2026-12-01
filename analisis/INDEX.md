@@ -21,7 +21,13 @@
 | Reggaetón romántico / desamor (ES) | MELODÍA + GANCHO + CONCEPTO/HUMOR | `reggaeton-romantico/_FORMULA.md` | `reggaeton-romantico/todavia.md` (La Factoria); `llamado-de-emergencia.md` (Daddy Yankee); `ayer-la-vi.md` (Don Omar); `igual-que-ayer.md` (R.K.M & Ken-Y); `su-nombre-en-mi-cuaderno.md` (Makano, 2010); `te-quiero.md` (Flex, 2007); `te-amo-tanto.md` (2009); `luna.md` (2007) |
 | Reggaetón clásico / perreo (Luny Tunes) | RITMO + CONCEPTO cómico + RIMA mono | `reggaeton-perreo-clasico/_FORMULA.md` | `reggaeton-perreo-clasico/agarrala.md` (Trebol Clan, 2004); `noche-de-entierro.md` (Luny Tunes con varios, ≈2005) |
 | Cumbia romántica / sonidera | MELODÍA + GANCHO llamada-respuesta | `cumbia/_FORMULA.md` | `cumbia/que-nadie-sepa-mi-sufrir.md` (La Sonora Dinamita); `cumbia/17-anos.md` (Los Ángeles Azules, 1999) |
-| Balada romántica clásica (octosílabos) | MELODÍA + MÉTRICA 8 | `balada-romantica-clasica/_FORMULA.md` | `balada-romantica-clasica/tu-me-pides-que-te-olvide.md` (Leo Dan, 1973) |
-| Pop-rock español acústico | ATMÓSFERA + IMÁGENES + GIRO | `pop-rock-espanol/_FORMULA.md` | `pop-rock-espanol/en-algun-lugar.md` (Duncan Dhu) |
+| Balada romántica clásica (octosílabos) | MELODÍA + MÉTRICA 8 | `balada-romantica-clasica/_FORMULA.md` | `balada-romantica-clasica/tu-me-pides-que-te-olvide.md` (Leo Dan, 1973); `balada-romantica-clasica/un-beso-y-una-flor.md` (Nino Bravo, 1972) |
+| Pop-rock español acústico | ATMÓSFERA + IMÁGENES + GIRO | `pop-rock-espanol/_FORMULA.md` | `pop-rock-espanol/en-algun-lugar.md` (Duncan Dhu); `pop-rock-espanol/la-chispa-adecuada.md` (Héroes del Silencio, 1995) |
+| Ska / rock latino 90s | GIRO + DIÁLOGO + RITMO | `rock-latino-ska/_FORMULA.md` | `rock-latino-ska/matador.md` (Los Fabulosos Cadillacs, 1993); `rock-latino-ska/pachuco.md` (Maldita Vecindad) |
+| Pop-rock latino (Maná) | GANCHO + HIPÉRBOLE + MINI-GIRO | `pop-rock-latino/_FORMULA.md` | `pop-rock-latino/rayando-el-sol.md` (1990); `pop-rock-latino/clavado-en-un-bar.md` (1997) |
+| Grupera romántica / balada | MELODÍA + MÉTRICA 8 + DETALLE | `grupera-romantica/_FORMULA.md` | `grupera-romantica/navidad-sin-ti.md` (Los Bukis, 1986); `a-donde-vayas.md` (Los Bukis, 1989); `ven-porque-te-necesito.md` (Los Temerarios) |
+| Italo-pop / pop-disco | GANCHO-EXCUSA + ALEGRÍA | `italo-pop/_FORMULA.md` | `italo-pop/sara-perche-ti-amo.md` (Ricchi e Poveri, 1981) |
+| Folk andino de dignidad / protesta | HISTORIA + RETÓRICA | `folklore-andino-protesta/_FORMULA.md` | `folklore-andino-protesta/cholo-soy.md` (Luis Abanto Morales) |
+| Pop de actitud | GANCHO de pregunta + IRONÍA | `pop-actitud/_FORMULA.md` | `pop-actitud/a-quien-le-importa.md` (Thalía; original Alaska y Dinarama) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).

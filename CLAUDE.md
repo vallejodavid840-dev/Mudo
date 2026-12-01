@@ -142,3 +142,13 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - EVITAR: narrar la escena paso a paso ("le tomo la mano… empieza a temblar"); tags de producción ("Romantic style in the world"); "why" por "y"/faltas de ortografía; "lucero", "aire vital", "sin ti no respiro"; el ángulo "amo su inocencia" de una menor dicho por un adulto (en adaptaciones, personajes de la misma edad o sin edad).
   - Nombres artísticos con palabras ofensivas: referirse al artista como "N." y no repetirlo.
   - Géneros añadidos: cumbia, balada romántica clásica, pop-rock español acústico; reggaetón romántico ampliado (2007–2010).
+
+- Aprendizajes (lote de 12: Matador, Rayando el sol, Pachuco, Clavado en un bar, La chispa adecuada, Navidad sin ti, Ven porque te necesito, A donde vayas, Sarà perché ti amo, Un beso y una flor, Cholo soy y no me compadezcas, A quién le importa):
+  - GIROS: apodo con doble sentido que se resignifica (Matador); mini-giro de UNA palabra entre coros ("bendita" → "maldita"); frase-excusa que lo explica todo ("será porque te amo"); reclamo cambiante + respuesta fija con giro ("tú también fuiste rebelde").
+  - ESTRUCTURA: estrofa abrazada ABBA con frase fija al inicio y al final; arranque justo después de la escena ("no te quise ofender"); profecía/maldición suave ("a donde vayas… sentirás lo mismo"); ancla de calendario + objetos de la fecha + ironía concreta ("ahora tengo el regalo que me pedías").
+  - MÉTRICA: "Navidad sin ti" y "Clavado en un bar" ya van casi todo en 8 sílabas; el poema andino se apoya en unidad de 6/12; el italiano en 11 → en español 8.
+  - RETÓRICA: hipérbole comparativa con remate ("es más fácil llegar al sol que a tu corazón"); antítesis ("me muero por ti, viviendo sin ti"); lista de tres lugares concretos; pregunta retórica doble + respuesta corta; preguntas escalonadas ×4–6; aforismo de dignidad o de verdad universal; lista-como-equipaje con contraste ("un beso y una flor… ligero equipaje / las penas pesan").
+  - CONTRAEJEMPLOS DE COHERENCIA: La chispa adecuada (una imagen distinta por línea, poesía sin hilo).
+  - EVITAR/CUIDAR: nombres reales, lugares y jerga local (Barracas, la cana, tequila, piñatas, "clavado", "se raja", "pachuco", "greñudos"), términos étnicos/raciales, armas literales, política específica, avisos hablados al inicio, outros que repiten el título, errores de transcripción ("libidinoso").
+  - Géneros añadidos: ska/rock latino, pop-rock latino (Maná), grupera romántica, italo-pop, folk andino de dignidad, pop de actitud; pop-rock español y balada clásica ampliados.
+- Si el usuario cierra el mensaje con la palabra "Estas" (u otra palabra suelta), tomarla como cierre del mensaje y seguir.

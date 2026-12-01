@@ -25,3 +25,13 @@ Spanish acoustic pop-rock with a western feel, 92 BPM, 4/4, strummed acoustic gu
 ```
 ## J. NO hacer
 Abstracción sin lugar, poesía sin detalle, versos fragmentados de largo desigual, coda con fade, anglicismos.
+
+## K. AÑADIDO CON "La chispa adecuada" (Héroes del Silencio, 1995)
+- **Hook-aforismo repetido ×4:** una frase de verdad universal ("todo arde si le aplicas la chispa adecuada") que se repite al final con una palabra cambiada (giro). En español: aforismo con humor ("todo se rompe si lo usas sin leer el manual").
+- **Anáfora "No sé distinguir…"** (3 líneas) para armar el pre-coro.
+- **Antítesis "propio / ajeno"** ("el fuego era mío, la ceniza era de otros"): dos sustantivos opuestos.
+- **Atmósfera de rock épico:** ~90 BPM, guitarras con eco, batería grande, voz grave.
+- **Contraejemplo de coherencia:** una imagen distinta por línea (avispas, dunas, pan, catedral, león) = poesía sin hilo. En nuestras canciones: UNA familia de imágenes y escenas reales.
+```
+Dark epic Spanish rock, 90 BPM, 4/4, ringing guitars with delay, big slow drums, deep bass, moody intense atmosphere, hook built on a repeated aphorism line, deep expressive voice, young male lead David, neutral Latin Spanish accent, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
+```
