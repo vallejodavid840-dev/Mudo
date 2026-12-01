@@ -9,5 +9,6 @@
 | Alt pop rock irónico | LETRA/HUMOR + GANCHO + GIRO | `alt-pop-rock-ironico/_FORMULA.md` | `alt-pop-rock-ironico/all-star.md` (Smash Mouth, 1999) |
 | Soft rock playero / bucle | MELODÍA + vibra (letra = contraejemplo) | `soft-rock-playero/_FORMULA.md` | `soft-rock-playero/ocean-man.md` (Ween, 1997) |
 | Rap pop ligero (Bronx) | GANCHO + FLOW + HUMOR | `rap-pop-bronx/_FORMULA.md` | `rap-pop-bronx/big-guy.md` (Ice Spice) |
+| Reggaetón pop tropical (ES) | GANCHO + RITMO + DOBLES SENTIDOS | `reggaeton-pop/_FORMULA.md` | `reggaeton-pop/agua.md` (Tainy y J Balvin) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
