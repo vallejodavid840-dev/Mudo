@@ -86,3 +86,5 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Si el título no se da o es dudoso, identificarla (conocimiento propio o búsqueda) y decir qué tan segura es la identificación.
 - Aprendizaje transversal reciente: una imagen rara se vuelve creíble si pertenece a la misma familia semántica; NO cambiar de persona gramatical dentro de una canción (yo/tú/ella); la rima puede ser el "motor" de la canción (un solo sonido repetido por toda la letra).
 - Géneros analizados añadidos: pop rock alegre (Accidentally in Love).
+
+- Aprendizaje (I'm a Believer): esqueleto "ANTES → PIVOTE → DESPUÉS" = giro estructural (verso cínico, línea-pivote repetida, coro contrario); doble sentido sonoro al cierre del coro (frases que suenan igual y significan lo opuesto); aforismo con quiasmo. Añadir siempre detalles concretos que el original no tenga. Géneros analizados añadidos: pop rock 60s / conversión.
