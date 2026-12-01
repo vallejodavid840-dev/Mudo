@@ -12,5 +12,8 @@
 | Reggaetón pop tropical (ES) | GANCHO + RITMO + DOBLES SENTIDOS | `reggaeton-pop/_FORMULA.md` | `reggaeton-pop/agua.md` (Tainy y J Balvin) |
 | Soul pop Motown / vuelta a casa | GANCHO + HISTORIA + SKIT de amigos | `soul-pop-motown/_FORMULA.md` | `soul-pop-motown/goin-back-to-indiana.md` (Jackson 5, ≈1970–71) |
 | Hip hop minimalista / jefe tranquilo | RITMO (espacio) + HOOK de plantilla | `hiphop-minimalista/_FORMULA.md` | `hiphop-minimalista/drop-it-like-its-hot.md` (Snoop Dogg, 2004) |
+| Hip hop party / boom bap festivo | GANCHO que mueve + COMPARACIONES-CHISTE | `hiphop-party-boombap/_FORMULA.md` | `hiphop-party-boombap/jump-around.md` (House of Pain, 1992) |
+| Rock himno de estadio (balada y arena) | MELODÍA/HIMNO + RITMO de pisotón | `rock-himno-estadio/_FORMULA.md` | `rock-himno-estadio/we-are-the-champions.md` (Queen, 1977); `rock-himno-estadio/eye-of-the-tiger.md` (Survivor) |
+| Synth-pop / new wave | ESTILO/ATMÓSFERA + título-mantra | `synthpop-newwave/_FORMULA.md` | `synthpop-newwave/everybody-wants-to-rule-the-world.md` (Tears for Fears, ≈1985) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
