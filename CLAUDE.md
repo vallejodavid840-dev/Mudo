@@ -80,3 +80,9 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Antes de entregar una canción, pasar el checklist de `analisis/_REGLAS_HISTORIA.md`.
 - Compatibilidad: sigue valiendo "no canciones tipo cuento largo": pedir coherencia, no narración.
 - Géneros analizados añadidos: rock/pop de carretera (Life Is a Highway).
+
+### MODO AUTOMÁTICO (dicho por el usuario)
+- De aquí en adelante el usuario manda solo **título + letra** (a veces solo la letra). NO esperar ni pedir instrucciones: ejecutar SIEMPRE el protocolo completo (veredicto ritmo/melodía/letra, análisis detallado con sección "Historia y coherencia", guardar en `analisis/<genero>/`, actualizar `_FORMULA.md` e `INDEX.md`, commit y push, avisar que quedó guardado) y mejorar con cada canción.
+- Si el título no se da o es dudoso, identificarla (conocimiento propio o búsqueda) y decir qué tan segura es la identificación.
+- Aprendizaje transversal reciente: una imagen rara se vuelve creíble si pertenece a la misma familia semántica; NO cambiar de persona gramatical dentro de una canción (yo/tú/ella); la rima puede ser el "motor" de la canción (un solo sonido repetido por toda la letra).
+- Géneros analizados añadidos: pop rock alegre (Accidentally in Love).
