@@ -1,5 +1,5 @@
 # FÓRMULA — CRUNK (acumulada)
-Canciones analizadas: Act A Fool (Three 6 Mafia ft. Lil Jon, 2006).
+Canciones analizadas: Act A Fool (Three 6 Mafia ft. Lil Jon, 2006); Krazy (Pitbull ft. Lil Jon, ~2007–08).
 Actualizar esta página cada vez que entre otra canción de crunk.
 
 ## A. ADN rítmico del género
@@ -42,3 +42,13 @@ Latin crunk hip hop club anthem, 75 BPM half-time stomp, 4/4, heavy distorted 80
 ```
 - Para versión más rápida/perreo: cambiar a "dembow-crunk, 95 BPM" (comprobar que el conteo de 8 sílabas siga cuadrando).
 - Nota: crunk original = gritos. Nuestra regla = sin gritos → "chanted, commanding, not screaming".
+
+## H. AÑADIDO CON "KRAZY" (crunk de baile / hip-house, ~125–130 BPM)
+- **Variante rápida:** crunk fusionado con dance/hip-house (~125–130 BPM, bombo en todos los tiempos). Usar cuando se quiera pista de baile; "Act A Fool" (~70–80 BPM half-time) para pisotón lento.
+- **Plantilla de verso "A sin B"**: líneas de 8 sílabas en pareados AABB, dos mitades de 4 sílabas ("[X], sin [lo suyo] | [Y], sin [lo suyo]"). **Usar categorías genéricas o personajes de la vida real de cualquiera** (el taxista sin queja, mi mamá sin sermón, el lunes sin flojera), NO celebridades ni marcas ni políticos.
+- **Premisa-concepto con palabra de doble sentido** (crazy = absurdo y fiesta): una palabra-título que sirve de puente entre verso y coro. En español buscar palabras con doble lectura ("loco", "bomba", "fuego", "pesado").
+- **Pre-coro de lista con remate (regla de tres + golpe):** tres items del mismo tipo y un 4º que rompe ("…y tu mamá"). Es un mini-giro repetible.
+- **Coro-chant extremo:** la misma línea de 8 sílabas ×7 + remate corto distinto; el coro final cambia UNA línea (giro).
+- **Puente de lista geográfica:** 12–16 líneas "En ___ se ponen locos" con ciudades/países latinos reconocibles (pan-latino, sin mexicanismos); respeta a todos los públicos.
+- **Comando final en español** ("sube el volumen"): úsalo como corte a mitad de canción, no como outro.
+- **Prohibido copiar:** nombres reales, estereotipos raciales, anglicismos, outro hablado.
