@@ -17,7 +17,7 @@
 | Synth-pop / new wave | ESTILO/ATMÓSFERA + título-mantra | `synthpop-newwave/_FORMULA.md` | `synthpop-newwave/everybody-wants-to-rule-the-world.md` (Tears for Fears, ≈1985) |
 | Jazz-funk / soul soleado | VIBE + MANTRA | `jazz-funk-soul/_FORMULA.md` | `jazz-funk-soul/everybody-loves-the-sunshine.md` (Roy Ayers, ≈1976) |
 | Hip hop confesional / nostalgia | HISTORIA + MARCO cotidiano | `hiphop-confesional/_FORMULA.md` | `hiphop-confesional/talking-to-my-diary.md` (Dr. Dre, 2015) |
-| Corridos (tumbado / homenaje) | HISTORIA + VOZ DEL DIFUNTO + skit | `corridos/_FORMULA.md` | `corridos/siempre-clave.md` (Clave 702 y T3R Elemento, 2020) |
+| Corridos (tumbado / homenaje) | HISTORIA + VOZ DEL DIFUNTO + skit | `corridos/_FORMULA.md` | `corridos/siempre-clave.md` (Clave 702 y T3R Elemento, 2020); `corridos/mar-azul.md` (Natanael Cano, 2026) |
 | Reggaetón romántico / desamor (ES) | MELODÍA + GANCHO + CONCEPTO/HUMOR | `reggaeton-romantico/_FORMULA.md` | `reggaeton-romantico/todavia.md` (La Factoria); `llamado-de-emergencia.md` (Daddy Yankee); `ayer-la-vi.md` (Don Omar); `igual-que-ayer.md` (R.K.M & Ken-Y); `su-nombre-en-mi-cuaderno.md` (Makano, 2010); `te-quiero.md` (Flex, 2007); `te-amo-tanto.md` (2009); `luna.md` (2007) |
 | Reggaetón clásico / perreo (Luny Tunes) | RITMO + CONCEPTO cómico + RIMA mono | `reggaeton-perreo-clasico/_FORMULA.md` | `reggaeton-perreo-clasico/agarrala.md` (Trebol Clan, 2004); `noche-de-entierro.md` (Luny Tunes con varios, ≈2005) |
 | Cumbia romántica / sonidera | MELODÍA + GANCHO llamada-respuesta | `cumbia/_FORMULA.md` | `cumbia/que-nadie-sepa-mi-sufrir.md` (La Sonora Dinamita); `cumbia/17-anos.md` (Los Ángeles Azules, 1999); `cumbia/ingratitud.md` (Noe Morales, 1998); `cumbia/se-prendio-la-fiesta.md` (La Vagancia, 2013); `cumbia/el-mandarina.md` (La Vagancia, 2020) |
@@ -32,5 +32,8 @@
 | Reggaetón / perreo actual | GANCHO-OFERTA + RITMO minimal | `reggaeton-urbano-actual/_FORMULA.md` | `reggaeton-urbano-actual/una-noche-en-medellin.md` (Cris MJ, Karol G, Ryan Castro, 2023) |
 | Pop mexicano / estilo Juan Gabriel | MELODÍA + REVANCHA elegante | `pop-mexicano-popurri/_FORMULA.md` | `pop-mexicano-popurri/popurri-juan-gabriel.md` (Pandora) |
 | Latin dance-pop | CHANT + COPLA INFANTIL + RITMO | `latin-dance-pop/_FORMULA.md` | `latin-dance-pop/wepa.md` (Gloria Estefan, 2011) |
+| Rap latino alternativo (Calle 13) | CORO-LISTA + IDENTIDAD + REVELACIÓN tardía | `rap-latino-alternativo/_FORMULA.md` | `rap-latino-alternativo/latinoamerica.md` (Calle 13, 2010); `rap-latino-alternativo/john-el-esquizofrenico.md` (Calle 13, 2008; contenido sensible, solo técnica) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
+
+Pendientes: `analisis/_PENDIENTES.md` (canciones sin letra o sin título).

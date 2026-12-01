@@ -23,3 +23,14 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed acoustic guitars with a bright r
 ```
 ## I. NO hacer
 Nombres reales, lugares muy locales, regionalismos fuertes, armas con apología, inglés, dedicatoria hablada al inicio, mezcla de largos.
+
+## J. AÑADIDO CON "Mar Azul" (Natanael Cano, corrido tumbado romántico, 2026)
+- **Coro octosílabo modelo:** 5 líneas seguidas de 8 sílabas con rima ojos / antojo, mirada / estaba. Es el patrón exacto del usuario ("Ni el Presidente", "¿Y Ahora Qué?"): usarlo como molde de coro.
+- **Instrumentación para el prompt de estilo:** bajo quinto, requinto, tuba/bajo, voz juvenil.
+- **Giro del lujo:** "el lujo más caro que tengo eres tú": reemplazar el dinero por lo que de verdad pesa.
+- **Verso 3 + 1:** tres líneas de 10 y una línea larga de confesión ("esto queda entre tú y yo"). En Suno todo a 8.
+- **Cadena "-arte"** en el verso (darte / parte / regalarte).
+- **Evitar:** "mija", "no está pelada", "chavalo", cosificación ("me seduces a tu antojo"), intro hablada.
+```
+Romantic Mexican corrido tumbado, 98 BPM, 4/4, warm bajo quinto strumming, bright requinto melody, deep tuba bass, crisp snare, tender melancholic mood, evenly sized octosyllabic phrases, young male lead David, neutral Latin Spanish accent, soft sincere voice, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
+```

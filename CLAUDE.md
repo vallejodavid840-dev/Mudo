@@ -161,3 +161,13 @@ Cada vez que el usuario mande una letra o canción de referencia:
   - REGISTROS: "usted" como ternura (no mezclar con "tú" en el mismo bloque); condicional como reproche ("si nos hubiéramos casado…"); metáfora única de la sed.
   - EVITAR: popurrí/cambios de tempo; estereotipos étnicos ("gitana"); marcas (Balenciaga, iPhone), anglicismos (gym, drip, party), jerga local (guayeteo, bellaqueo, chamo, pana, caray), contenido sexual explícito y comentarios sobre el cuerpo, prejuicios sobre mujeres y dinero, tags de grupo/productor, intro/outro hablados, mezcla de idiomas.
   - Géneros añadidos: cumbia festiva/humor (RKT), reggaetón actual, pop mexicano estilo Juan Gabriel, latin dance-pop; balada clásica ampliada.
+
+- Aprendizajes (Latinoamérica, John el esquizofrénico, Mar Azul):
+  - **Coro-lista de 8 líneas × 8 sílabas con gradación** ("Tú no puedes comprar ___": de lo externo a lo íntimo, termina en "mis dolores"). Molde directo para el estilo del usuario.
+  - Anáfora de identidad ("Soy…", "Tengo…") con pareados perfectos y una imagen concreta por pareado; una paradoja corta por canción ("un pueblo sin piernas, pero que camina").
+  - Auto-presentación como primera línea ("Mi nombre es ___ y soy ___") y revelación tardía (cambiar lo que se creía del narrador: edad, oficio, rol) SIN violencia ni estigma de salud mental.
+  - Lista de hazañas absurdas + remate romántico ("por ti todo lo que hago lo hago por ti") = humor afín al usuario, sin nombres reales ni sexo explícito.
+  - Corrido tumbado romántico "Mar Azul": coro de 5 líneas de 8 sílabas (ojos/antojo); giro "el lujo más caro que tengo eres tú"; instrumentación bajo quinto + requinto + tuba.
+  - NO copiar: nombres reales y política específica (Operación Cóndor, Maradona, García Márquez), drogas, violencia gráfica, estigma de enfermedad mental, daño a animales, mezcla de idiomas, "mija/no está pelada/chavalo".
+- Si el usuario pega solo el título de una canción (sin letra), NO inventar la letra: anotarla en `analisis/_PENDIENTES.md` y pedirla.
+- Géneros añadidos: rap latino alternativo; corridos ampliado (tumbado romántico).
