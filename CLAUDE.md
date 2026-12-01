@@ -42,3 +42,20 @@ Cuando el usuario pida o mande canciones/letras, aplica SIEMPRE estas reglas. Pr
 - "Ni el Presidente" (corrido tumbado de 4 voces con giro final)
 - "¿Y Ahora Qué?" (rap himno de barrio, 8 sílabas parejas)
 - "Nota de Voz"
+
+## PROTOCOLO DE ANÁLISIS DE REFERENCIAS (guardar SIEMPRE)
+Cada vez que el usuario mande una letra o canción de referencia:
+1. Analizarla MUY MUY detallado, a nivel profesional, sacándole todo el jugo. No resumir.
+2. Guardar el análisis en `analisis/<genero>/<cancion>.md` (una carpeta por género; si el género se repite, va en la misma carpeta).
+3. Mantener `analisis/<genero>/_FORMULA.md` por género: fórmula acumulada con lo que se repite en las canciones de ese género (métrica, rimas, estructura, BPM, tipo de gancho, recursos, vocabulario). Actualizarla con cada canción nueva del mismo género.
+4. Hacer commit y push a la rama después de guardar.
+5. Al componer una canción de un género, leer primero su `_FORMULA.md` y aplicarlo (sin copiar frases ni repetir el molde de una canción anterior).
+
+### Contenido obligatorio de cada análisis
+- **Género y subgénero**, BPM aproximado, feel, tipo de voz y flow, y cómo se describiría en el prompt de estilo de Suno (en inglés).
+- **RITMO (lo más detallado):** compás, patrón rítmico, sílabas por línea sección por sección, dónde caen los acentos, si el flow es a tiempo, en doble tiempo o con síncopa, respiraciones y pausas, cómo se mantiene parejo el largo, y qué instrumentos marcan el ritmo.
+- **Estructura:** orden de secciones, líneas por sección, dónde entran el gancho, el puente, los skits y el giro.
+- **Rimas:** esquema (AABB, encadenada, etc.), tipo (consonante/asonante), cadenas de rima, palabras clave y rimas internas.
+- **Recursos de letra:** doble sentido, punchlines, humor, detalles concretos, giro final, repetición del gancho.
+- **Vocabulario y temas:** palabras típicas, tono, ángulo, nivel de crudeza.
+- **Fórmula reutilizable:** qué copiar como técnica y qué evitar para no repetir molde.
