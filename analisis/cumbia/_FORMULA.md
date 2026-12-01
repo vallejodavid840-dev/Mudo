@@ -27,3 +27,19 @@ Romantic Latin cumbia, 98 BPM, 4/4, bouncy tumbao bass, shaker and guiro percuss
 ```
 ## J. NO hacer
 Escenas narradas paso a paso, frases arcaicas, anglicismos, paréntesis, largos desiguales, coro final idéntico sin giro.
+
+## K. AÑADIDO CON "Ingratitud", "Se prendió la fiesta" y "El Mandarina" (cumbia festiva y de humor)
+Canciones añadidas: "Ingratitud" (Noe Morales, 1998), "Se prendió la fiesta" (La Vagancia, 2013), "El Mandarina" (La Vagancia, 2020).
+- **Cumbia festiva/humorística (RKT):** ~95–105 BPM, bajo tumbao, güiro, teclado, voz juvenil. La más alineada con el estilo del usuario: "El Mandarina".
+- **Plantilla del compa (de "El Mandarina"):** los amigos ("nosotros") hablan de un compa ("tú"): **antes** (vida de soltero, 2–3 detalles) → **qué cambió** (3 detalles concretos y verificables: el perfil, el celular, la cocina) → "regresa y te perdonamos" → apodo-chiste en el coro → excusa final. Humor sin odio.
+- **Apodo-chiste con coro:** una palabra-apodo ("mandarina") repetida; tiene que entenderse sin jerga (buscar un apodo que Suno cante claro y que cualquier latino entienda).
+- **Excusa final como remate:** "dice que se quedó sin batería" → una frase corta que cierra el chiste.
+- **Voz colectiva:** "los vagos te perdonamos". Solo David (hablando como "nosotros", sin coro).
+- **Mono-rima de 4 en e-e / "-ar" ×6:** elegir un sonido y llevarlo en todo el verso. Rima limpia.
+- **Chant de 7 sílabas + instrucciones de pista** ("pon las palmas ahí"): "ya se prendió la fiesta". Sin nombre del grupo.
+- **Orgullo auténtico:** "la canto porque quiero y no por imitar": una línea de identidad.
+- **Exclamación-título (Ingratitud):** "Qué ingratitud" (5 sílabas) + línea-imagen ("en cada lágrima se muere nuestro amor").
+- **Evitar:** nombres del grupo, jerga local, intro/outro hablados, "quien se quiere matar", anglicismos.
+```
+Festive barrio cumbia with a reggaeton-cumbia (RKT) groove, 100 BPM, 4/4, bouncy tumbao bass, shaker and guiro, bright keyboard riff, upbeat funny storytelling feel, catchy short chant hook, evenly sized phrases landing on the beat, young male lead David, neutral Latin Spanish accent, playful confident voice, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
+```

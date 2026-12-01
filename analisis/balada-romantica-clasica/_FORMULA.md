@@ -29,3 +29,15 @@ Abstracciones, frases hechas, lenguaje arcaico, largos desiguales, coro final id
 - **Aforismo final:** "lo querido siempre queda atrás": frase simétrica. Con humor: "lo bueno siempre se acaba cuando llega la cuenta".
 - **Rima encadenada en -í/-é** en el verso (ti / aquí / jardín; iré / partiré).
 - **Estilo:** balada épica con orquesta, ~75 BPM, voz potente.
+
+## L. AÑADIDO CON "El amor y la felicidad", "Cara de gitana" y "Tú con él" (balada 60s–70s)
+Canciones añadidas: "El amor y la felicidad" (Leo Dan, 1974), "Cara de gitana" (Daniel Magal, 1978), "Tú con él" (Los Iracundos, 1968).
+- **Patrón "8 + tag corto de 3–5 sílabas"** (Tú con él): una línea de 8 y un eco del título. En Suno: tag dentro del conteo, solo David.
+- **Giro de la revelación a mitad:** "yo fui la excusa". Una frase que cambia el sentido y que va en el puente, no al final.
+- **Aforismo-estribillo ×4:** "el amor y la felicidad, en cuanto llegan se van". Frase simétrica corta, repetida. Con humor: "el dinero y la quincena, en cuanto llegan se van".
+- **Vocalise a mitad:** "lai rai rai ra" = 4 sílabas sin letra; en Suno funciona como corte melódico entre estrofas (no como outro).
+- **Imagen inicial concreta:** "te vi bailando, otro te abrazaba pero me mirabas a mí". Una escena de 4 líneas con un detalle que lo cambia todo.
+- **Oxímoron y paradoja:** "me diste tu amor con una espada"; "el licor abre mis heridas y más te quiero". Una línea por canción es suficiente.
+- **Rumor y autocrítica:** "ya me han contado que estás linda"; "un poquito yo me hice querer".
+- **Contraste de largo por sección** (verso corto / pre largo) es válido en baladas, pero para Suno **todas las líneas del mismo largo**.
+- **Evitar:** estereotipos étnicos ("gitana"), exotización, "discúlpame los celos" sin gracia.
