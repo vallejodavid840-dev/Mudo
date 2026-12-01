@@ -88,3 +88,5 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Géneros analizados añadidos: pop rock alegre (Accidentally in Love).
 
 - Aprendizaje (I'm a Believer): esqueleto "ANTES → PIVOTE → DESPUÉS" = giro estructural (verso cínico, línea-pivote repetida, coro contrario); doble sentido sonoro al cierre del coro (frases que suenan igual y significan lo opuesto); aforismo con quiasmo. Añadir siempre detalles concretos que el original no tenga. Géneros analizados añadidos: pop rock 60s / conversión.
+
+- Aprendizaje (All Star): giro de doble sentido con UNA palabra puesta tarde (change = monedas/cambio) y marco simétrico ("Alguien me dijo… / Alguien me pidió…"); proverbio volteado en el coro; autoburla de apertura con detalle visual concreto; humor con dato real y encogimiento de hombros; pre-coro de 8 sílabas paralelas; rima interna para sostener líneas largas. Géneros añadidos: alt pop rock irónico.

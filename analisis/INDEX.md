@@ -6,5 +6,6 @@
 | Rock/pop de carretera | GANCHO + ESTILO + HISTORIA | `rock-pop-carretera/_FORMULA.md` | `rock-pop-carretera/life-is-a-highway.md` (Tom Cochrane 1991 / Rascal Flatts 2006) |
 | Pop rock alegre | GANCHO + RIMA motor + energía | `pop-rock-alegre/_FORMULA.md` | `pop-rock-alegre/accidentally-in-love.md` (Counting Crows, 2004) |
 | Pop rock 60s / conversión | ESTRUCTURA-GIRO + GANCHO | `pop-rock-60s/_FORMULA.md` | `pop-rock-60s/im-a-believer.md` (Neil Diamond / The Monkees 1966; Smash Mouth 2001) |
+| Alt pop rock irónico | LETRA/HUMOR + GANCHO + GIRO | `alt-pop-rock-ironico/_FORMULA.md` | `alt-pop-rock-ironico/all-star.md` (Smash Mouth, 1999) |
 
 Regla transversal: `analisis/_REGLAS_HISTORIA.md` (historia/coherencia, aplica a todo).
