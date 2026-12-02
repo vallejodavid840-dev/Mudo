@@ -153,3 +153,10 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Anticipar a los que hablan mal:** "Dirán de mí que soy lo peor, que fui feliz y no fue así" (mí / así). Es una voz que se adelanta a la crítica, sin atacar.
 - **"Le batallé bastante pa' llegar a donde estoy"** (frase de esfuerzo simple).
 - Todo lo demás de esa letra (armas, blindadas, marcas, lugares, drogas) no se usa.
+
+## S. LECCIÓN DE "SI LOS ÚLTIMOS SON LOS PRIMEROS": EL CREDO EN VOZ DE REFRÁN
+- **Por qué mis "leyes" sonaban infantiles y esto no:** las mías eran observaciones graciosas sobre "la gente" ("quien dice X hace Y") con diminutivos. Esto es un **credo personal**: aforismos dichos en primera persona, atados a una postura ("yo no cambio por dinero", "que me mantenga sencillo", "no olvido lo malo").
+- **Plantilla:** (1) refrán conocido volteado como estribillo; (2) 4–6 aforismos en 8 sílabas ("yo no cambio por dinero / billetes vienen y van"); (3) oración de humildad ("que me mantenga sencillo"); (4) memoria: gratitud a los pocos que creyeron y "no olvido lo malo"; (5) advertencia sin violencia ("un arma de doble filo meterse conmigo", arma figurada); (6) cierre con pregunta + respuesta corta ("¿cómo me vas a criticar? lograr lo que he logrado ya les falta").
+- **Métrica:** muchas líneas caen en 8 (las agudas -ar/-ir/-án suman +1). Estribillo en pareados cortos de 6.
+- **Rima del estribillo:** -ero (primeros / espero / quiero / dinero) + a-a (nada / daña).
+- **NO copiar:** jerga ("no hay pedo", "ocupo", "pinche", "culero", "luego luego"), marihuana y tags.

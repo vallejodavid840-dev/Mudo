@@ -32,6 +32,10 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 | destrampar(se) | soltarse, desatarse | soltarse |
 | morrillo | de niño / de joven | "desde chico" |
 | gabacho | estadounidense (jerga) | evitar |
+| no hay pedo | no hay problema | "no hay problema" |
+| luego luego | de inmediato | "de inmediato" |
+| calar ("que ni le calen") | aguantar, soportar | aguantar |
+| pasarse de vivo | abusar, aprovecharse | pasarse de listo |
 | "tumbado" | relajado (también el nombre del género) | solo como nombre del género en el estilo |
 - **Groserías permitidas por el usuario:** cabrón, mierda, puta madre. Las demás: evitar.
 
