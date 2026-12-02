@@ -6,7 +6,8 @@
 > 3. **Solo palabras que cualquiera entienda en cualquier país:** nada de lugares (México), marcas (Oxxo), comidas (arepa, empanada), jerga ("es madres", "wey", "chido") ni palabras regionales, ni siquiera pequeñas. Si no la entienden a la primera, se cambia.
 > 4. **Muy creativo, con efecto WOW:** idea original, doble sentido y GIRO final. No repetir errores de canciones anteriores.
 > 5. **NADA DE HISTORIAS NI CUENTOS (salvo que el usuario diga "historia"):** prohibido narrar acciones en secuencia ("llego a la cena, pido, dejo el abrigo, me voy": el oyente solo "se va imaginando" y no encaja). Escribir SENTIMIENTO, VIBRA, ACTITUD y GANCHO: declaraciones, listas de reglas, comparaciones, preguntas, órdenes, confesiones, retratos. Los detalles concretos van como afirmaciones, no como escena paso a paso.
-> 6. Pasar siempre `analisis/_CHECKLIST_ENTREGA.md` antes de entregar.
+> 6. **NADA INFANTIL (jamás):** la letra no puede sonar a canción de niños ni a "simple": prohibidos los diminutivos (-ito/-ita: platito, poquito), los chistes de cuna ("quien dice X hace Y" con cosas de niño), las rimas fáciles y sonsonete (cena/llena), las frases cortas obvias. Debe sonar ADULTA, con peso: imágenes fuertes, aforismos con filo, sarcasmo, orgullo, dolor o swagger; vocabulario de vida adulta (lealtad, deuda, orgullo, silencio, desprecio, perdón, dinero, madrugada). Rimas con palabras de sustancia, no con relleno.
+> 7. Pasar siempre `analisis/_CHECKLIST_ENTREGA.md` antes de entregar.
 
 Cuando el usuario pida o mande canciones/letras, aplica SIEMPRE estas reglas. Prioridad: el ESTILO y el RITMO importan más que nada.
 
@@ -196,3 +197,5 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Checklist: `analisis/_CHECKLIST_ENTREGA.md`.
 
 - REGLA REPETIDA: sin historias ni escenas narradas paso a paso (error cometido en "El Fantasma de la Cuenta": narraba llegar, pedir, dejar el abrigo, escapar). Solo vibra, sentimiento, actitud, listas, declaraciones, comparaciones y gancho; el giro final sale de un cambio de una línea, no de un cuento.
+
+- REGLA REPETIDA: NADA INFANTIL. "Las Leyes de la Gente" fue rechazada por sonar infantil/simple (platito, poquito, chistes de cuna, rimas de sonsonete). Escribir adulto, con peso, filo y sustancia.

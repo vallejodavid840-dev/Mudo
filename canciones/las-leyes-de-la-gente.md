@@ -1,3 +1,5 @@
+> **DESCARTADA por el usuario:** suena infantil y simple (diminutivos, chistes de cuna, rimas fáciles). Regla guardada: nada infantil.
+
 # Las Leyes de la Gente (corrido tumbado, solo David)
 
 ## Letra

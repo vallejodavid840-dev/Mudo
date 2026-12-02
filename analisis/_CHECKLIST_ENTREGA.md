@@ -25,6 +25,11 @@ Dicho por el usuario ("es de ley"). Pasar TODO esto antes de enviar letra + esti
 - [ ] La letra **no cuenta un cuento ni narra acciones en secuencia** (llego, pido, me voy…). Si el oyente "se va imaginando" una escena paso a paso, se reescribe.
 - [ ] Solo vibra, sentimiento, actitud: declaraciones, reglas, listas, comparaciones, preguntas, órdenes, retratos. Salvo que el usuario pida una historia.
 
+## 4c. NADA INFANTIL (regla del usuario)
+- [ ] Sin diminutivos (-ito/-ita), sin chistes ni frases de cuna, sin rimas de sonsonete o demasiado fáciles.
+- [ ] Suena ADULTA: peso, filo, sarcasmo, orgullo, dolor, swagger; imágenes y aforismos con sustancia.
+- [ ] Leerla como si la cantara un adulto serio: si suena a canción de niños, se reescribe.
+
 ## 5. CREATIVIDAD (el "WOW")
 - [ ] Una idea original y sorprendente (concepto, doble sentido, giro) que haga decir "wow".
 - [ ] **GIRO final** que cambie el sentido (un cambio de una palabra o línea en el último coro).
