@@ -140,3 +140,10 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - El mismo género usa **6** (intro), **10** (ruptura), **8–9** (estribillo agudo) y **14–16** (versos largos). **Siempre parejo dentro del bloque.** Para Suno se elige UNA medida (8) para toda la canción.
 ### P5. NO copiar
 - Drogas, "negocios", marcas (YSL, Dior, Rolex, Birkin, Supreme, Versace, WhatsApp), objetivación, jerga (clika, morros, güerita, mija), diminutivos (besito), saludos y tags.
+
+## Q. LECCIÓN DEL BLOQUE "PACAS DE BILLETES" (solo 4 técnicas de forma)
+- **Setup → payoff (giro de eco):** dejar una acusación abierta al principio ("dicen que ya no soy el mismo") y responderla mucho después con una línea corta de 7 ("hoy soy el mismo, usted cambió").
+- **Humor de detalle de ropa o de costumbre:** "usaba la ropa tumbada y tumbada sigue luciendo, solo que se elevó el precio al marcador".
+- **Cierre honesto que baja el alarde:** "yo solito lo gané, también me tocó perder; no soy lo que quiero ser".
+- **Estrofa de dos tiradas** (4 + 4 con dos sonidos distintos).
+- **NO se copia:** crimen, drogas, armas, marcas, lugares, cosificación, tags ni jerga. No se escribe nada que glorifique crimen o violencia.

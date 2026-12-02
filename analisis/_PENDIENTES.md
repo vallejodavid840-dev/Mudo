@@ -10,3 +10,4 @@
 | "Para ser directo, no me arrepiento" | Título y artista | Pegada sin encabezado; los tags dicen "Nata". |
 | "Güerita flow rock star" | Título y artistas | El saludo dice "Oscar Maydon". |
 | "Como de costumbre" | Año y confirmar artistas | Título tomado de la primera línea. |
+| Bloque "Pacas de billetes…" | Títulos y artistas | Varios corridos de alarde pegados juntos; solo se anotaron técnicas de forma. |
