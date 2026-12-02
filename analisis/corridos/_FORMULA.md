@@ -147,3 +147,9 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Cierre honesto que baja el alarde:** "yo solito lo gané, también me tocó perder; no soy lo que quiero ser".
 - **Estrofa de dos tiradas** (4 + 4 con dos sonidos distintos).
 - **NO se copia:** crimen, drogas, armas, marcas, lugares, cosificación, tags ni jerga. No se escribe nada que glorifique crimen o violencia.
+
+## R. LECCIÓN DEL INICIO DE "HE TRABAJADO DURO…" (solo la estrofa de superación)
+- **Cuarteta de superación con pareados EXACTOS** de líneas largas (8+8): quiero / primero (-ero) y caí / aquí (-í). Cada línea dice una sola idea: trabajé / lo intenté / me caí / saldré de aquí.
+- **Anticipar a los que hablan mal:** "Dirán de mí que soy lo peor, que fui feliz y no fue así" (mí / así). Es una voz que se adelanta a la crítica, sin atacar.
+- **"Le batallé bastante pa' llegar a donde estoy"** (frase de esfuerzo simple).
+- Todo lo demás de esa letra (armas, blindadas, marcas, lugares, drogas) no se usa.
