@@ -40,6 +40,7 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 | "queda bien" | adulador | adulador, falso |
 | mugrero | jolgorio, desorden | desorden (evitar) |
 | echarse pa' atrás | rendirse | rendirse |
+| cora | corazón | corazón |
 | "tumbado" | relajado (también el nombre del género) | solo como nombre del género en el estilo |
 - **Groserías permitidas por el usuario:** cabrón, mierda, puta madre. Las demás: evitar.
 

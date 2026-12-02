@@ -170,3 +170,14 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Retrato social:** "los 'queda bien'… nomás te palmean el hombro si necesitan un paro".
 - **Refrán del padre al cierre:** "'amigo de todos, amigo de nadie', me dijo mi padre" (el refrán entrecomillado y atribuido).
 - **NO copiar:** groserías fuertes, alcohol/drogas, jerga ("agüitar", "paro", "mugrero", "desmadre", "pa'", "morro"), tags.
+
+## U. LECCIÓN DE "QUÉ VIDA": SENTIMIENTO DE RUPTURA EN 4 BLOQUES Y 4 SONIDOS
+- **Estructura:** 4 bloques de 8–9 líneas, **cada uno con su propio sonido de rima y su propio largo**: "-ida" (lamento) → "-er" aguda (reclamo) → "-ido" (confesión) → alternancia e-e / a-o (puente). Variedad sin romper el ritmo.
+- **Tirada "-ida":** vida, despedida, olvida, querida, herida, caída, perdía, querías, perdidas, salida (todas con el mismo sonido).
+- **Autoburla amarga:** "yo que le prometí a Dios nunca rogarle y mira" (lo que juré no hacer, lo hago).
+- **Dos comparaciones seguidas:** "como el aire me haces falta, como el tiempo no pude volver".
+- **El corazón como cosa perdida:** "dime el corazón dónde lo dejé".
+- **Fama vs dolor:** "vivo de viaje, pero voy dolido".
+- **Fortaleza fingida:** "odio cuando tengo que ser fuerte, aunque por dentro esté llorando".
+- **Giro de ternura al cierre:** "todo pasa por algo, ojalá esté mejor en sus brazos".
+- **NO copiar:** "ni el alcohol ni las mujeres me sanan", la línea ambigua sobre morir, "cora".
