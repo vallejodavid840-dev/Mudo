@@ -48,3 +48,20 @@
 - Decir las cosas DIRECTO, sin explicar: "dicen los ingleses contando intereses" (imagen en una mesa, sin movimientos).
 - "Tengo amigos en [lugar], de [lugar] a [lugar]": afirmación directa, sin contar cómo los conoció. (Técnica; en mis letras uso lugares genéricos, no nombres.)
 - PROHIBIDOS los movimientos de escena ("llegué, me senté, miré al cielo, dije hola"). Las canciones tienen LÓGICA.
+
+## 8. Rechazo de "Yo Fui Primero" (usuario: "es una mierda") y lecciones
+**Lo único que gustó:** "Hoy me abren cualquier entrada / hoy llevo oro en cada mano / todo lo gané temprano" (afirmaciones directas, con ego, sin forzar).
+
+**Qué falló:**
+1. **Repetí sus ejemplos para agradarle** ("niños que comen basura", "primero yo..."). Él dio ejemplos, NO los pidió en la letra. Se nota que lo fuerzo. Los ejemplos sirven para entender el nivel, no para copiarse.
+2. **Rimas forzadas:** opinión/discusión/ocasión/corazón (rima por rima). Cada palabra tiene que estar ahí por una RAZÓN de sentido, no porque rime.
+3. **Líneas sin sentido lógico:** "crecí con hambre" (¿y quién crece sin hambre?), "sin llorar" (¿no lloró de niño?), "me quisieron hacer callar" (¿quién?), "niños que comen basura" (cambio de tema), "esa fue mi escuela dura". Cada línea debe responder a la anterior, sin saltar de tema, y contestar quién/qué/cómo.
+4. **Coro "primero yo, segundo yo, tercero yo" = forzado** y el verso "quien me dudó se arrepintió / me aplaudió" tiene poco ego: pide más ego, más crudo, con groserías (el insulto directo al que lo ignoró), no frases educadas.
+5. **Dije "ya entendí" y no lo hice.** Antes de entregar: releer cada línea y preguntarme "¿se entiende?, ¿es lógica?, ¿por qué esta palabra?" y AJUSTAR yo misma hasta que se vea top.
+
+## 9. Lo que SÍ quiere (modelos del usuario)
+- **Amenaza CAMUFLADA** (sin decir "te voy a matar"): "no nos manda el presidente", "pues vengan, los espero, con el armamento entero". Se entiende lo que significa sin decirlo. (Mi límite: peligro y advertencia velada sí; matar/armas como trofeo, no.)
+- **Frases cortas de actitud, con una palabra que dice mucho:** "no necesito morras, yo necesito plata", "disfruto lo malo", "morras tengo varias, no quiero a ninguna, buscan el dinero, no es por ser (insulto)". Son egos sin adornos, con humor crudo y doble sentido.
+- **Ego duro y crudo, groserías fuertes neutras** (mierda, puta madre, hijo de puta, cabrón) en puntos de ataque a quien lo ignoró o lo quiso callar.
+- Si hay parte tranquila, al final y solo si se gana (no meterla de relleno).
+- Más variedad en el ego: presumir, desprecio, humor negro, autosuficiencia, no solo "yo primero".
