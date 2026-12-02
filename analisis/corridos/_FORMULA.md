@@ -71,3 +71,12 @@ Género favorito del usuario: aplicar esto antes de componer cualquier corrido o
 ```
 Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars with a bright requinto lead, deep tuba-like bass, light trap hi-hats and soft 808 undertone, steady relaxed groove, evenly sized octosyllabic phrases with strong rhyme, confident youthful mood, young male lead David, neutral Latin Spanish accent, natural warm voice, no screaming, solo voice, no harmonies, no backing vocals, no choir, same steady flow, no tempo changes, starts immediately with the vocal, no intro, ends right after the final chorus, no outro, no fade out
 ```
+
+## L. LECCIÓN DE "NUEVA VIDA" (la letra "real"): AUTORRETRATO + CESURA 6+6 + TIRADA ASONANTE
+(Ver análisis profundo en `corridos/nueva-vida.md`.)
+- **Qué se escribe:** un autorretrato en primera persona (edad, carácter, valores, gratitud, familia, cambio, actitud). **Sin escenas, sin hablarle a un "tú", sin aforismos sobre "la gente", sin chistes.**
+- **Métrica real:** líneas de 12 = 6+6, cada mitad una idea completa (en Suno: o 12 con cesura, o cada mitad como línea de 6–8 si el usuario lo pide así).
+- **Rima:** tirada asonante de 4–8 líneas con el mismo sonido (a-o, a-e, u-a), no pareados de palabras fáciles.
+- **Tono:** sereno y seguro, humilde y orgulloso, sin diminutivos.
+- **Un giro chiquito por bloque:** "lujos y no materiales", "perfil bajo, así nadie me busca".
+- **Pendiente:** confirmar con el usuario si quiere 8 o 12 (6+6) y si acepta la rima asonante.
