@@ -1,3 +1,5 @@
+> **DESCARTADA por el usuario:** no se entiende ('firme muro', 'para el falso, sin futuro', 'y tú, aunque falles, seguro' se pusieron por la rima). Ver versión 2.
+
 # Con Mi Nombre No Se Juega (corrido tumbado, solo David)
 
 ## Letra

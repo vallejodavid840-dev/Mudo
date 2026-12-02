@@ -30,6 +30,10 @@ Dicho por el usuario ("es de ley"). Pasar TODO esto antes de enviar letra + esti
 - [ ] Suena ADULTA: peso, filo, sarcasmo, orgullo, dolor, swagger; imágenes y aforismos con sustancia.
 - [ ] Leerla como si la cantara un adulto serio: si suena a canción de niños, se reescribe.
 
+## 4d. SE ENTIENDE A LA PRIMERA (regla del usuario)
+- [ ] Cada línea es una frase completa y clara, como la diría una persona. **Cero frases raras o elípticas puestas solo para rimar** ("firme muro", "sin futuro").
+- [ ] Leer cada línea sola: ¿se entiende sin explicación? Si no, se cambia la IDEA (no se fuerza la rima).
+
 ## 5. CREATIVIDAD (el "WOW")
 - [ ] Una idea original y sorprendente (concepto, doble sentido, giro) que haga decir "wow".
 - [ ] **GIRO final** que cambie el sentido (un cambio de una palabra o línea en el último coro).
