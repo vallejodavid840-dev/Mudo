@@ -24,3 +24,27 @@
 - Meter ego explícito: "yo primero", respuesta a los que dudaron, desprecio por el que manda.
 - Letra con carne y detalles concretos, no ideas sueltas ni infantiles.
 - Mantener reglas de oro (8 sílabas, rima completa, se entiende a la primera, giro, adictiva).
+
+## 5. Crítica del usuario a "Otra Vez" (qué NO hacer)
+- "Yo canto lo que yo siento" = bajoneante, sin ego, cliché y repetitivo.
+- "Nació de mi mal momento": no se entiende. Todo debe entenderse.
+- "Todo es verdad lo que cuento y lo digo sin lamento": suena a niño.
+- "No les gusta, dicen pues, y la ponen otra vez": agarra palabras solo para encajar la rima; suena a rapero de película.
+- "Sigo cantando y creciendo, aprendiendo y viviendo": suena a canción de religión ("aleluya").
+- Falta egocentrismo y DUREZA.
+- Cantar sobre cantar (hablar de la propia canción) es relleno: evitarlo.
+- Nadie canta "vamos cantando y voy riendo, baila la cumbia".
+
+## 6. Qué SÍ da dureza y mensaje
+- Realidad dura y concreta ("niños en la basura, niños que comen"): enseñar la verdadera cara del país.
+- Ángulo de superación: "todos me despreciaron y ahora salgo adelante", mostrando de dónde vengo.
+- Temas del género: satisfacerse a sí mismo, ego, ser odiado, demostrar lo hecho.
+- Ego dentro de lo sentimental ("Nueva vida"): edad con presunción ("17 y ando de arriba para abajo"), "rodeado de lujos y no materiales" (presume y a la vez habla de la familia).
+- Ego de autosuficiencia: "a mí nadie me ayuda, vivo solo, no necesito ayuda".
+- Perseverancia con ego: "tanto buscar el modo, algún día se me va a dar".
+- El mensaje a veces sí y a veces no, según la ocasión.
+
+## 7. Técnica de "Ni el Presidente" que sí funcionó
+- Decir las cosas DIRECTO, sin explicar: "dicen los ingleses contando intereses" (imagen en una mesa, sin movimientos).
+- "Tengo amigos en [lugar], de [lugar] a [lugar]": afirmación directa, sin contar cómo los conoció. (Técnica; en mis letras uso lugares genéricos, no nombres.)
+- PROHIBIDOS los movimientos de escena ("llegué, me senté, miré al cielo, dije hola"). Las canciones tienen LÓGICA.
