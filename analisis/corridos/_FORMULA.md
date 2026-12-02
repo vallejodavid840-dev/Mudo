@@ -101,3 +101,11 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - Ambas canciones son **irregulares** (4–20): flow hablado. En Suno se iguala a 8 (o 12 = 6+6 si el usuario lo pide).
 ### M4. NO copiar
 - Marcas, drogas, objetivación, nombres de artistas, saludos hablados, jerga ("vo'a", "feria", "pacas", "güeras"), "abstinencia" suelta si Suno la canta raro.
+
+## N. LECCIÓN DE LA LETRA "CULIACÁN" (solo forma)
+- **Las canciones medidas del género tienen líneas parejas de 12–14 (dos mitades de 6–7) en toda la tirada.** Dos referencias independientes lo confirman ("Nueva vida" 12; este bloque 13–14). Para Suno: igualar el largo en toda la canción (8, o 12 = 6+6 si el usuario lo pide).
+- **Tirada asonante de 8 líneas** con el mismo sonido (e-o): estándar del género.
+- **Grieta de verdad dentro del alarde** ("aunque no siento nada de esto no quiero salir; mi vida es gris a veces") → da peso. Aplicable a un personaje de swagger con una frase de vacío en el puente. Versión nuestra: sin crimen ni drogas (ej. éxito, orgullo, cansancio).
+- **Detalle mundano que rompe el tono** ("los jueves hay dos por uno").
+- **Tag de remate repetido** ("pa' que sepan, nomás") dentro del conteo.
+- **No se componen canciones sobre personas reales del crimen ni glorificando violencia.**

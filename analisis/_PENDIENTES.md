@@ -6,3 +6,4 @@
 | "Ella baila sola" (Eslabón Armado y Peso Pluma) | El estribillo con el título | La letra pegada (dos veces) trae solo los versos; falta el coro. |
 | "Hollywood" | Artista y año | El tag hablado cita a Estevan Plazola y Rancho Humilde; confirmar si es el artista o un productor/presentador. |
 | "Lagunas" y "Lady Gaga" | Confirmar títulos y artistas | El usuario pegó las dos letras seguidas, sin títulos. Identificadas de memoria por la letra y los tags. |
+| Letra "Culiacán" (corrido tumbado de alarde narco) | Título y artista | Pegada sin encabezado. Solo se analizó la forma (no el contenido). |
