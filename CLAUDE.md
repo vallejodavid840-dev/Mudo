@@ -199,3 +199,5 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - REGLA REPETIDA: sin historias ni escenas narradas paso a paso (error cometido en "El Fantasma de la Cuenta": narraba llegar, pedir, dejar el abrigo, escapar). Solo vibra, sentimiento, actitud, listas, declaraciones, comparaciones y gancho; el giro final sale de un cambio de una línea, no de un cuento.
 
 - REGLA REPETIDA: NADA INFANTIL. "Las Leyes de la Gente" fue rechazada por sonar infantil/simple (platito, poquito, chistes de cuna, rimas de sonsonete). Escribir adulto, con peso, filo y sustancia.
+
+- ESTADO ACTUAL (dicho por el usuario): "aún no tienes letra, no puedes": todavía no sé escribir las letras (ni las historias ni cómo son). NO entregar canciones por iniciativa propia: seguir estudiando las referencias que mande el usuario y componer SOLO cuando lo pida de nuevo. Las canciones rechazadas (El Fantasma de la Cuenta, Las Leyes de la Gente, Segunda Llamada) quedan en `canciones/` como ejemplos de lo que NO funcionó.
