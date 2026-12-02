@@ -80,3 +80,24 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Tono:** sereno y seguro, humilde y orgulloso, sin diminutivos.
 - **Un giro chiquito por bloque:** "lujos y no materiales", "perfil bajo, así nadie me busca".
 - **Pendiente:** confirmar con el usuario si quiere 8 o 12 (6+6) y si acepta la rima asonante.
+
+## M. LECCIÓN DE "LAGUNAS" y "LADY GAGA" (tumbado 2023)
+### M1. "Lagunas" = el modelo de SENTIMIENTO ADULTO (lo más cercano a "sentimiento, vibra y gancho")
+- **Postura emocional original:** alejarse por amor ("de lejos es mejor, no por mí, esto es por los dos"). No suplica ni insulta.
+- **Doble sentido fino:** una palabra con dos mundos ("lagunas": olvidos y aguas).
+- **Metáfora sostenida sin nombrarla:** abstinencia/meta = dejar a alguien como se deja un hábito.
+- **"Qué-pasaría-si" en 2 líneas:** "en otra galaxia sí fue diferente".
+- **Imagen concreta tierna:** "volver a besar tu frente".
+- **Tirada en "-ente"** para el estribillo: mente / siente / frente / diferente.
+- **Vocalise "na-na-na"** como hook melódico (a mitad, no como outro).
+- **Sin escena:** puro sentimiento.
+### M2. "Lady Gaga" = técnica de alarde SIN su contenido
+- **Tirada a-a** en un estribillo de 4 líneas (palabras de cierre con el mismo sonido).
+- **Mini-gancho de dos palabras repetidas** para cerrar ("solo disfrutan, solo disfrutan").
+- **Detalle moderno con ironía** (que nadie sube nada a las redes; solo disfruta).
+- **Números de suerte** que riman.
+- **Pase de turno con nombre** (solo si el usuario pide varias voces).
+### M3. Métrica
+- Ambas canciones son **irregulares** (4–20): flow hablado. En Suno se iguala a 8 (o 12 = 6+6 si el usuario lo pide).
+### M4. NO copiar
+- Marcas, drogas, objetivación, nombres de artistas, saludos hablados, jerga ("vo'a", "feria", "pacas", "güeras"), "abstinencia" suelta si Suno la canta raro.
