@@ -27,6 +27,11 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 | pa' / pa'l / pa'rriba | para / para el / para arriba | para / para el / para arriba |
 | al tiro, jefazo, viejo (como saludo) | de inmediato, jefe, amigo | de inmediato, jefe, amigo |
 | clica / raza / banda | grupo de amigos | grupo, amigos |
+| al chile / neta | de verdad, sinceramente | "de verdad", "sinceramente" |
+| guacha / guachar | mira / mirar | mira |
+| destrampar(se) | soltarse, desatarse | soltarse |
+| morrillo | de niño / de joven | "desde chico" |
+| gabacho | estadounidense (jerga) | evitar |
 | "tumbado" | relajado (también el nombre del género) | solo como nombre del género en el estilo |
 - **Groserías permitidas por el usuario:** cabrón, mierda, puta madre. Las demás: evitar.
 
@@ -45,6 +50,8 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 **-ando / -endo (gerundios):** brillando, soñando, esperando, luchando, creciendo, sufriendo, corriendo, viviendo, queriendo, perdiendo, sintiendo, pensando
 **-eso:** confieso, beso, preso, peso, exceso, regreso, proceso, ileso, progreso
 **-ada / -ado (femenino):** nada, mirada, llamada, madrugada, jugada, salida, espada, parada, callada, sellada
+**-ego / -uego:** llego, luego, juego, fuego, ruego, niego, apego, sosiego, ciego, entrego, riego, colegio
+**-eros / -eros:** ceros, dineros, llenos, sinceros, primeros, ligeros, verdaderos, compañeros
 **-ella / -ello:** estrella, huella, bella, aquella, cuello, sello, destello, camello? (evitar)
 
 ## 3. VERBOS DE ACTITUD (útiles, universales)
