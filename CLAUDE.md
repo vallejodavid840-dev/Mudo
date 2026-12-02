@@ -5,7 +5,8 @@
 > 2. **Todas las líneas con las MISMAS sílabas** (8 por defecto). Nunca una línea corta con una larga ni palabras larguísimas metidas a la fuerza: Suno las lee rápido, se desincroniza y se daña la canción. Si no cabe, se reescribe.
 > 3. **Solo palabras que cualquiera entienda en cualquier país:** nada de lugares (México), marcas (Oxxo), comidas (arepa, empanada), jerga ("es madres", "wey", "chido") ni palabras regionales, ni siquiera pequeñas. Si no la entienden a la primera, se cambia.
 > 4. **Muy creativo, con efecto WOW:** idea original, doble sentido y GIRO final. No repetir errores de canciones anteriores.
-> 5. Pasar siempre `analisis/_CHECKLIST_ENTREGA.md` antes de entregar.
+> 5. **NADA DE HISTORIAS NI CUENTOS (salvo que el usuario diga "historia"):** prohibido narrar acciones en secuencia ("llego a la cena, pido, dejo el abrigo, me voy": el oyente solo "se va imaginando" y no encaja). Escribir SENTIMIENTO, VIBRA, ACTITUD y GANCHO: declaraciones, listas de reglas, comparaciones, preguntas, órdenes, confesiones, retratos. Los detalles concretos van como afirmaciones, no como escena paso a paso.
+> 6. Pasar siempre `analisis/_CHECKLIST_ENTREGA.md` antes de entregar.
 
 Cuando el usuario pida o mande canciones/letras, aplica SIEMPRE estas reglas. Prioridad: el ESTILO y el RITMO importan más que nada.
 
@@ -193,3 +194,5 @@ Cada vez que el usuario mande una letra o canción de referencia:
 - Palabras universales: nada regional (México, Oxxo, arepa, empanada, "es madres", "wey"…).
 - Creatividad máxima con WOW y giro final; no repetir errores.
 - Checklist: `analisis/_CHECKLIST_ENTREGA.md`.
+
+- REGLA REPETIDA: sin historias ni escenas narradas paso a paso (error cometido en "El Fantasma de la Cuenta": narraba llegar, pedir, dejar el abrigo, escapar). Solo vibra, sentimiento, actitud, listas, declaraciones, comparaciones y gancho; el giro final sale de un cambio de una línea, no de un cuento.

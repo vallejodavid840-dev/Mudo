@@ -21,6 +21,10 @@ Dicho por el usuario ("es de ley"). Pasar TODO esto antes de enviar letra + esti
 - [ ] Cada línea tiene sentido y aporta; **cero relleno** ("yeah", "ay", "uoh" sueltos) y **cero frases vacías o bonitas sin sentido**.
 - [ ] Se entiende a la primera.
 
+## 4b. NADA DE HISTORIAS (regla del usuario)
+- [ ] La letra **no cuenta un cuento ni narra acciones en secuencia** (llego, pido, me voy…). Si el oyente "se va imaginando" una escena paso a paso, se reescribe.
+- [ ] Solo vibra, sentimiento, actitud: declaraciones, reglas, listas, comparaciones, preguntas, órdenes, retratos. Salvo que el usuario pida una historia.
+
 ## 5. CREATIVIDAD (el "WOW")
 - [ ] Una idea original y sorprendente (concepto, doble sentido, giro) que haga decir "wow".
 - [ ] **GIRO final** que cambie el sentido (un cambio de una palabra o línea en el último coro).

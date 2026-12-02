@@ -1,3 +1,5 @@
+> **DESCARTADA por el usuario:** narra una historia paso a paso (llego, pido, me voy). Regla guardada: no historias salvo que lo pida.
+
 # El Fantasma de la Cuenta (corrido tumbado, solo David)
 
 ## Letra
