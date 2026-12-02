@@ -12,3 +12,4 @@
 | "Como de costumbre" | Año y confirmar artistas | Título tomado de la primera línea. |
 | Bloque "Pacas de billetes…" | Títulos y artistas | Varios corridos de alarde pegados juntos; solo se anotaron técnicas de forma. |
 | "Si los últimos son los primeros" | Título y artista | Tomado de la primera línea; los tags dicen "HP / Hernan". |
+| "Ahí nomás, es el Hernán" | Título y artista | El tag dice "Hernán"; se tomó el título del primer verso. |

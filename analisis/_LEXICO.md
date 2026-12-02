@@ -36,6 +36,10 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 | luego luego | de inmediato | "de inmediato" |
 | calar ("que ni le calen") | aguantar, soportar | aguantar |
 | pasarse de vivo | abusar, aprovecharse | pasarse de listo |
+| paro ("un paro") | favor | favor |
+| "queda bien" | adulador | adulador, falso |
+| mugrero | jolgorio, desorden | desorden (evitar) |
+| echarse pa' atrás | rendirse | rendirse |
 | "tumbado" | relajado (también el nombre del género) | solo como nombre del género en el estilo |
 - **Groserías permitidas por el usuario:** cabrón, mierda, puta madre. Las demás: evitar.
 
@@ -52,6 +56,7 @@ Sirve para: (1) entender la jerga de las referencias y cambiarla por palabras qu
 **-eño:** dueño, sueño, empeño, pequeño, risueño, diseño
 **-ura / -uro:** seguro, duro, futuro, oscuro, maduro, ternura, locura, armadura, cordura, altura, aventura
 **-ando / -endo (gerundios):** brillando, soñando, esperando, luchando, creciendo, sufriendo, corriendo, viviendo, queriendo, perdiendo, sintiendo, pensando
+**-ar agudo largo (tirada):** dar, batallar, brindar, disfrutar, agüitar→desanimar, estar, pensar, generar, aprovechar, cansar, llegar, aguantar, levantar; y con -á: atrás, está, va, das, más, mal (cierres agudos)
 **-eso:** confieso, beso, preso, peso, exceso, regreso, proceso, ileso, progreso
 **-ada / -ado (femenino):** nada, mirada, llamada, madrugada, jugada, salida, espada, parada, callada, sellada
 **-ego / -uego:** llego, luego, juego, fuego, ruego, niego, apego, sosiego, ciego, entrego, riego, colegio

@@ -160,3 +160,13 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Métrica:** muchas líneas caen en 8 (las agudas -ar/-ir/-án suman +1). Estribillo en pareados cortos de 6.
 - **Rima del estribillo:** -ero (primeros / espero / quiero / dinero) + a-a (nada / daña).
 - **NO copiar:** jerga ("no hay pedo", "ocupo", "pinche", "culero", "luego luego"), marihuana y tags.
+
+## T. LECCIÓN DE "AHÍ NOMÁS, ES EL HERNÁN": 8+8 EN TIRADA AGUDA Y GIRO DE ECO
+- **Medida:** casi todas las líneas son **dos octosílabos pegados (8+8)** que cierran con rima aguda en "-ar / -á" a lo largo de 18+ líneas. **Es exactamente el molde para Suno**: cada mitad es una línea de 8; las parejas riman.
+- **Giro de eco con una palabra volteada:** abrir con "de tanto buscar el modo, algún día se me va a dar" y cerrar con "de tanto buscar el modo, la vida se va a cansar".
+- **Credo con karma:** "no le deseo el mal a nadie porque aquí eres lo que das".
+- **Paralelo balanceado:** "lealtad pa'l que está conmigo, bendición pa'l que se va".
+- **Detalle concreto anti-falsos-amigos:** "así como ahorita no escucho sonar el celular, tampoco quiero que suene cuando me levante más".
+- **Retrato social:** "los 'queda bien'… nomás te palmean el hombro si necesitan un paro".
+- **Refrán del padre al cierre:** "'amigo de todos, amigo de nadie', me dijo mi padre" (el refrán entrecomillado y atribuido).
+- **NO copiar:** groserías fuertes, alcohol/drogas, jerga ("agüitar", "paro", "mugrero", "desmadre", "pa'", "morro"), tags.
