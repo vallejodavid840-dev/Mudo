@@ -118,3 +118,25 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Estribillo:** el bloque largo (8+8) se repite igual.
 - **NO copiar:** drogas, saludos/tags, lugares, jerga, y toda la segunda mitad (fiesta/consumo).
 - **Respuesta a la duda pendiente:** para corridos, **8 sílabas por línea es válido y real**; las líneas largas se escriben como pares 8+8.
+
+## P. LECCIÓN DE "COMO DE COSTUMBRE", "PARA SER DIRECTO" y "GÜERITA FLOW ROCK STAR"
+### P1. "Para ser directo, no me arrepiento" = SEGUNDO MODELO de sentimiento adulto con GIRO (junto a "Lagunas")
+- **Verso en 10 sílabas casi exactas (5+5), rima ABAB** (e-o alternado con "-ía").
+- **Tirada "-ía":** mía / sabías / sentía / moría / tenías → 5–6 palabras con un solo sonido.
+- **Gratitud con filo:** "te agradezco, pero no eras mía y lo sabías".
+- **Dignidad sin cliché:** "no soy aquel que te dio rosas, pero te di mi corazón".
+- **Remates de 5 sílabas:** "Y lo superé", "Que ya no llames".
+- **Meta-línea:** "la canción se acaba y tú constante".
+- **GIRO FINAL:** "Que el amor también se volvió odio, recordé" → todo el tono de paz se revela como disfraz.
+### P2. "Como de costumbre" (solo forma)
+- Arranque en **pareados de 6 sílabas con rima perfecta** (costumbre / lumbre, negocios / socios, tumbado / cerrados): seco y rítmico.
+- Cierre de equilibrio: "con la mirada hacia el cielo y los pies puestos en el suelo".
+### P3. "Güerita flow rock star" (solo forma y detalles de cuidado)
+- **Tirada aguda** en el estribillo (-ar, -al, -ás).
+- **Pregunta hiperbólica** ("¿cuántos… te ocupo comprar?") sin marcas.
+- **Gesto de cuidado concreto:** ayudar a la familia de ella.
+- **Metáfora animal:** "domaste mi instinto animal".
+### P4. Datos de métrica nuevos
+- El mismo género usa **6** (intro), **10** (ruptura), **8–9** (estribillo agudo) y **14–16** (versos largos). **Siempre parejo dentro del bloque.** Para Suno se elige UNA medida (8) para toda la canción.
+### P5. NO copiar
+- Drogas, "negocios", marcas (YSL, Dior, Rolex, Birkin, Supreme, Versace, WhatsApp), objetivación, jerga (clika, morros, güerita, mija), diminutivos (besito), saludos y tags.

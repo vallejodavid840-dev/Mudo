@@ -7,3 +7,6 @@
 | "Hollywood" | Artista y año | El tag hablado cita a Estevan Plazola y Rancho Humilde; confirmar si es el artista o un productor/presentador. |
 | "Lagunas" y "Lady Gaga" | Confirmar títulos y artistas | El usuario pegó las dos letras seguidas, sin títulos. Identificadas de memoria por la letra y los tags. |
 | Letra "Culiacán" (corrido tumbado de alarde narco) | Título y artista | Pegada sin encabezado. Solo se analizó la forma (no el contenido). |
+| "Para ser directo, no me arrepiento" | Título y artista | Pegada sin encabezado; los tags dicen "Nata". |
+| "Güerita flow rock star" | Título y artistas | El saludo dice "Oscar Maydon". |
+| "Como de costumbre" | Año y confirmar artistas | Título tomado de la primera línea. |
