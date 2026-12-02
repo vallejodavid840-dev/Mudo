@@ -34,6 +34,10 @@ Dicho por el usuario ("es de ley"). Pasar TODO esto antes de enviar letra + esti
 - [ ] Cada línea es una frase completa y clara, como la diría una persona. **Cero frases raras o elípticas puestas solo para rimar** ("firme muro", "sin futuro").
 - [ ] Leer cada línea sola: ¿se entiende sin explicación? Si no, se cambia la IDEA (no se fuerza la rima).
 
+## 4e. PRUEBA DE REPETICIÓN (regla del usuario)
+- [ ] ¿La volvería a poner? Coro CORTO y pegajoso (chant, conteo, rima en cadena), una línea inolvidable y un giro WOW.
+- [ ] Si solo "está bien", se reescribe: lo correcto no basta.
+
 ## 5. CREATIVIDAD (el "WOW")
 - [ ] Una idea original y sorprendente (concepto, doble sentido, giro) que haga decir "wow".
 - [ ] **GIRO final** que cambie el sentido (un cambio de una palabra o línea en el último coro).
