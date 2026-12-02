@@ -109,3 +109,12 @@ Mexican corrido tumbado, 100 BPM, 4/4, strummed bajo sexto and acoustic guitars 
 - **Detalle mundano que rompe el tono** ("los jueves hay dos por uno").
 - **Tag de remate repetido** ("pa' que sepan, nomás") dentro del conteo.
 - **No se componen canciones sobre personas reales del crimen ni glorificando violencia.**
+
+## O. LECCIÓN DE "QUEMANDO UN GALLO DE VERDE" (solo la mitad de superación): OCTOSÍLABOS REALES
+- **Confirmado:** el verso corre en **octosílabos** (8 métricos; las rimas "-ar" son agudas y suman +1) y las líneas largas son **dos octosílabos pegados (8+8)** que riman al final de cada mitad ("pero se van a acordar | decían que no iba a triunfar"). Es la medida del usuario.
+- **Receta de superación (autorretrato):** recuerdo de una línea ("recuerdo cuando empecé") → "hoy ya no voy a parar" → "mis ojos ven otro lugar" → "logré mis sueños, quedan metas" → **pivote con los que dudaron** ("decían que no iba a triunfar, se van a acordar") → **imagen física** ("yo les pasé por un lado") → "ahora todo es más sencillo" → promesa ("hay pa' rato").
+- **Madurez sin rencor:** "sin rencores, ¿para qué?" (pregunta que cierra).
+- **Rima:** tirada con infinitivos (parar, lograr, mirar, saldar) = fácil, pareja y cantable.
+- **Estribillo:** el bloque largo (8+8) se repite igual.
+- **NO copiar:** drogas, saludos/tags, lugares, jerga, y toda la segunda mitad (fiesta/consumo).
+- **Respuesta a la duda pendiente:** para corridos, **8 sílabas por línea es válido y real**; las líneas largas se escriben como pares 8+8.
