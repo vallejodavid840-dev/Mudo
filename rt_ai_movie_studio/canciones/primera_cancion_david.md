@@ -1,60 +1,54 @@
-# Primera canción de David — "Se gana, no se hereda" (v2)
-Voz: DAVID1 (da732e81-c478-455c-ac39-d6bf179da601), audio_influence 0.8–0.9, sin describir la voz.
-Estado: v2 esperando aprobación / "dale" para Suno. La v1 ("Presente") fue RECHAZADA por el usuario.
-
-## Por qué se rechazó la v1 (aprendizaje, regla)
-- Contaba escenas domésticas ("mamá plancha la camisa") = narrar, no rapear.
-- Frases infantiles ("me manda con sonrisa"), tono de canción de niños.
-- Palabras sin sentido o poco claras ("trecho"); versos sin lógica.
-- Sin "wow": faltaban punchlines, imágenes fuertes y una tesis memorable.
-Regla: cada verso debe tener sentido claro al oído, cero tono infantil, no listar acciones cotidianas; usar actitud, doble sentido e imagen; el estribillo es una tesis corta repetible.
+# Primera canción de David — "Se gana, nunca se da" (v3)
+Referencia del usuario: corrido tumbado tipo "Ahí nomás, es el Hernán" (primera persona, voz humilde, frases llanas, rima única en -á, filosofía de vida).
+v1 y v2 fueron rechazadas. Esta v3 sigue la referencia: monorrima en -á (agudas), 7 sílabas reales + aguda = 8 métricas.
+Voz: DAVID1 (da732e81-c478-455c-ac39-d6bf179da601), audio_influence 0.8–0.9. Esperando "dale".
 
 ## ESTILO MUSICAL (EN)
-Light chill melodic hip hop, boom-bap feel, 85-90 BPM, mellow clean guitar loop, soft kick and snare, warm light bass, calm relaxed delivery, young and honest tone, simple and basic instrumental. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
+Light chill corrido tumbado with melodic hip hop feel, 85-90 BPM, mellow acoustic requinto guitar loop, soft kick and snare, warm light bass, calm relaxed humble delivery, young and honest tone, simple and basic instrumental. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
 
 ## LETRA
 [Verse 1 - Male lead]
-Diez mil voces en silencio
-yo pisando mi comienzo
-Piden nota para el año
-y les canto sin engaño
-Sin cuna y sin apellido
-pero tengo buen oído
-Del sur me traje la calma
-y un cuaderno lleno de alma
+Diez mil me ven respirar
+y no me dejo asustar
+Sin trampas yo voy a pasar
+lo que otros quieren comprar
+Del sur me vine a parar
+con la frente pa' mirar
+Si me toca batallar
+me toca y vuelvo a empezar
 
 [Chorus - Male lead]
-Se gana, nunca se hereda
-ni la nota ni la renta
-ni el aplauso ni la fama
-la lleva el que no se cansa
+Se gana, nunca se da
+lo que hay que saber guardar
+Con calma y sin apurar
+que el tiempo sabe pagar
 
 [Verse 2 - Male lead]
-Mi viejo sabe qué cuesta
-un pan sin días de fiesta
-Mi vieja carga en las manos
-lo que no aprenden los sabios
-Si repruebo, vuelvo al curso
-pero no cambio mi rumbo
-Yo no pido que me aplaudan
-pido que no me retengan
+Mi viejo sale a sudar
+y nunca lo oigo quejar
+Mi vieja sabe rezar
+y yo le debo el hogar
+Hoy no tengo qué mostrar
+pero tengo lealtad
+Y el que me quiera ayudar
+que me lo dé sin cobrar
 
 [Chorus - Male lead]
-Se gana, nunca se hereda
-ni la nota ni la renta
-ni el aplauso ni la fama
-la lleva el que no se cansa
+Se gana, nunca se da
+lo que hay que saber guardar
+Con calma y sin apurar
+que el tiempo sabe pagar
 
 [Verse 3 - Male lead]
-Siempre hay un alumno en la cima
-que no pisó nuestra esquina
-Promete todo en pizarra
-y lo borra con la manga
-Firmó con tinta prestada
-y pasó sin dar la cara
+Hay uno que vive de hablar
+pero no sabe mandar
+Jura en la plaza al hablar
+y se olvida al regresar
+Su nombre no hay que nombrar
+lo sabe todo el lugar
 
 [Final Chorus - Male lead]
-Se gana, nunca se hereda
-ni la nota ni la renta
-ni la silla ni la banda
-que a ti te queda tan ancha
+Se gana, nunca se da
+lo que hay que saber guardar
+Y el que no supo ganar
+la silla le va a pesar
