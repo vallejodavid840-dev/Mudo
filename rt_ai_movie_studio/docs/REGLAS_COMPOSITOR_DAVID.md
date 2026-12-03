@@ -50,3 +50,15 @@ Primero escribo, luego me juzgo como un lector humano. Señales de IA que debo b
 - Repetir literal el contexto de la historia (edad, "diez mil personas") en la letra.
 - Cero detalles concretos, cero contradicciones, cero humor ni imperfección.
 Lo humano: detalles concretos y raros, humor, duda, hablar a alguien, ironía en la tiradera, versos que no explican de más.
+
+## Reglas nuevas del usuario (v5 rechazada) — LEER ANTES DE CADA LETRA
+1. La historia que cuenta el usuario es CONTEXTO para meterme en el cuerpo de David y cantar con lógica. No va literal en la letra.
+2. NO inventar hechos que el usuario no me contó (ej. abuelita, espejo, "en mi casa no sobra nada", huérfano, etc.). Solo sé: existen las zonas (sur/norte/este/oeste), quiénes son los R.T, que David es joven y calmado, y lo que está en mundo/. Si no me lo dijo, no lo pongo. Si algo no tiene lógica con lo contado, no entra.
+3. Cada línea debe ENTENDERSE sin explicación ("ensayé con el espejo nomás", "en mi casa no sobra nada" confunden). Nada de imágenes sin sentido.
+4. Prohibido contar trivia o rutina ("salgo a la tienda, compro un chicle, lo boto"). Es infantil, como "los pollitos dicen pío".
+5. Modelo bueno: "Ni el Presidente". No cuenta una historia ni dice "me siento en una silla"; DESCRIBE la escena directo, desde adentro. Hay historia implícita, no narrada.
+6. Debe rimar y tener flow real; letra "increíble", con wow, ponerse en los zapatos de David.
+7. Autocrítica: antes de mostrar, preguntarme "si se la mando a ChatGPT, ¿diría que es IA?". Si sí, rehacer.
+8. Problema de Suno: en líneas largas acelera/fuerza para encajar y se desincroniza. Mantener líneas de longitud pareja y cantables a un mismo ritmo; pedir "same steady flow, no tempo changes, relaxed delivery".
+9. Ejemplo de cómo el usuario resume una historia de vida (solo para entender el nivel): "de niño trabajaba pa' comprarme mis cosas, siempre fiel a Dios" — hechos lógicos y directos, no rutinas.
+10. No crear letra hasta que el usuario cuente la nueva historia y lo pida.
