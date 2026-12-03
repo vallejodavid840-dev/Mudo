@@ -10,7 +10,8 @@ _PH = re.compile(r"\{\{(\w+)\}\}")
 
 
 def _http(url, data=None, headers=None, timeout=60, method=None):
-    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    # Cloudflare (proxy de RunPod) rechaza el User-Agent por defecto de urllib (error 1010)
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": "rtstudio/0.1", **(headers or {})}, method=method)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.read()
