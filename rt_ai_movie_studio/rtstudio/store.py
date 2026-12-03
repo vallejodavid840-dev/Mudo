@@ -103,7 +103,7 @@ class Store:
         return [dict(r) for r in self.db.q(q + " ORDER BY id DESC", a)]
 
     def resolve_issues(self, pid, shot_id):
-        self.db.conn().execute("UPDATE issues SET status='fixed' WHERE project_id=? AND shot_id=? AND status='open'", (pid, shot_id))
+        self.db.conn().execute("UPDATE issues SET status='fixed' WHERE project_id=? AND shot_id=? AND status IN ('open','needs_attention','retried')", (pid, shot_id))
 
     def approve(self, pid, shot_id, path):
         self.db.conn().execute("INSERT OR REPLACE INTO approvals VALUES(?,?,?,?)", (pid, shot_id, str(path), time.time()))
