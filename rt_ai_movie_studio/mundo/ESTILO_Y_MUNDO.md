@@ -33,3 +33,10 @@ Si algo choca, mandan las órdenes más recientes y las del encargo concreto.
 
 ## Pendiente
 - El usuario va a contar por dónde empiezan las canciones, más sobre David y sobre las otras zonas. Claude lo guarda todo aquí.
+
+## Historia: los inicios (dictado del usuario)
+- R.T son mejores amigos desde niños. David a los 16 (luego ~18; siguen jóvenes hasta nuevo aviso).
+- David gustaba de la música y encontró una radio.
+- Primera canción: a los 16, en el colegio, presentación obligatoria para pasar el año, en un coliseo con ~10.000 estudiantes. Esa canción lo dio a conocer.
+- Instrumental básico y ligero. Letra: el colegio (buen trato), dónde vive (el sur), trabajo, y al final una tiradera repentina y camuflada contra el presidente (Rodri, gobierna todo el sur; promete, jura y no cumple). Nunca se nombra en la letra.
+- La historia es contexto, no se cuenta literal en la letra. La primera canción debe ser muy buena.
