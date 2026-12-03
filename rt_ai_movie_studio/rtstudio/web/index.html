@@ -1,0 +1,69 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R.T. AI Movie Studio</title>
+<style>
+:root{--bg:#0e0f14;--card:#171923;--line:#262a38;--tx:#e8eaf2;--mut:#8b91a7;--ac:#7c5cff;--ok:#2fbf71;--bad:#ef4b5f;--warn:#f0b429}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 system-ui,sans-serif;display:flex;min-height:100vh}
+nav{width:210px;background:#0a0b10;border-right:1px solid var(--line);padding:16px;flex-shrink:0}
+nav h1{font-size:15px;margin:0 0 14px;letter-spacing:.5px}nav h1 span{color:var(--ac)}
+nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--mut);cursor:pointer;margin-bottom:2px}nav a.on,nav a:hover{background:var(--card);color:var(--tx)}
+main{flex:1;padding:22px;overflow:auto;max-width:1300px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 12px;font-size:16px}textarea,input,select{width:100%;background:#0e0f14;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:10px;font:inherit}
+textarea{min-height:220px;resize:vertical}button{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer;font-weight:600}
+button.big{font-size:16px;padding:14px 26px;background:linear-gradient(90deg,#7c5cff,#c34bff)}button.sec{background:#262a38}button:disabled{opacity:.4}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.grow{flex:1}.mut{color:var(--mut)}
+.bar{height:8px;background:#0e0f14;border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ac)}.bar i.f{background:var(--bad)}
+.pill{padding:2px 9px;border-radius:99px;font-size:12px;background:#262a38}.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top}th{color:var(--mut);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.tile{background:#0e0f14;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tile img,.tile video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#000}.tile div{padding:8px;font-size:12px}
+.hide{display:none}.banner{padding:10px 14px;border-radius:8px;background:#2a2113;color:var(--warn);margin-bottom:14px}
+</style></head><body>
+<nav><h1>R.T. <span>AI MOVIE</span><br>STUDIO</h1>
+<a data-t="home" class="on">Panel principal</a><a data-t="new">Nuevo proyecto</a><a data-t="prod">Producción</a><a data-t="jobs">Cola de trabajos</a>
+<a data-t="chars">Personajes</a><a data-t="locs">Escenarios</a><a data-t="vids">Vídeos</a><a data-t="issues">Errores y correcciones</a><a data-t="movie">Película y exportar</a>
+<hr style="border-color:#262a38"><div class="mut" id="sys" style="font-size:12px"></div></nav>
+<main>
+<div id="banner"></div>
+<section id="t-home"><div class="card"><h2>Proyectos</h2><table id="plist"></table></div></section>
+<section id="t-new" class="hide"><div class="card"><h2>Nuevo proyecto cinematográfico</h2>
+<input id="title" placeholder="Título de la película"><br><br><textarea id="story" placeholder="Escribe aquí la historia completa de tu película…"></textarea><br><br>
+<div class="row"><label>Duración objetivo (min) <input id="minutes" type="number" value="10" style="width:90px"></label><label>Idioma <select id="lang"><option value="es">Español</option><option value="en">English</option><option value="ja">日本語</option></select></label>
+<span class="grow"></span><button class="big" id="go">GENERAR PELÍCULA</button></div>
+<p class="mut">Un solo clic: guion, personajes, escenarios, planos, imágenes, vídeo, voces, música, control de calidad, reparación y montaje.</p></div></section>
+<section id="t-prod" class="hide"><div class="card"><h2 id="ptitle">—</h2><div id="pstatus"></div></div><div class="card"><h2>Progreso por departamentos</h2><div id="depts"></div></div>
+<div class="card"><h2>Planos</h2><div id="shotsum"></div></div><div class="card"><h2>Registro</h2><div id="events" class="mut" style="font-size:12px"></div></div></section>
+<section id="t-jobs" class="hide"><div class="card"><div class="row"><h2 class="grow">Administrador de trabajos</h2><select id="jf" style="width:150px"><option value="">todos</option><option>pending</option><option>running</option><option>failed</option><option>blocked</option><option>done</option></select><button class="sec" id="pause">Pausar/Reanudar</button><button class="sec" id="retryall">Reintentar fallidos</button></div><table id="jtab"></table></div></section>
+<section id="t-chars" class="hide"><div class="card"><h2>Galería de personajes</h2><div class="grid" id="gchars"></div></div></section>
+<section id="t-locs" class="hide"><div class="card"><h2>Galería de escenarios</h2><div class="grid" id="glocs"></div></div></section>
+<section id="t-vids" class="hide"><div class="card"><h2>Galería de vídeos</h2><div class="grid" id="gvids"></div></div></section>
+<section id="t-issues" class="hide"><div class="card"><h2>Sólo problemas (lo aprobado no se muestra)</h2><table id="itab"></table></div></section>
+<section id="t-movie" class="hide"><div class="card"><h2>Película</h2><div id="mv" class="mut">Aún no hay película.</div></div></section>
+</main>
+<script>
+let pid=localStorage.pid||"",tab="home";const $=s=>document.querySelector(s);
+const api=async(u,o)=>{const r=await fetch(u,o);if(!r.ok){let t=await r.text();throw new Error(t)}return r.json()};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>{tab=a.dataset.t;document.querySelectorAll("nav a").forEach(x=>x.classList.toggle("on",x==a));document.querySelectorAll("main section").forEach(s=>s.classList.toggle("hide",s.id!="t-"+tab));refresh()});
+$("#go").onclick=async()=>{try{$("#go").disabled=true;const r=await api("/api/projects",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title:$("#title").value,story:$("#story").value,minutes:+$("#minutes").value,language:$("#lang").value})});pid=r.id;localStorage.pid=pid;await api(`/api/projects/${pid}/generate`,{method:"POST"});document.querySelector('[data-t=prod]').click()}catch(e){alert(e.message)}finally{$("#go").disabled=false}};
+$("#pause").onclick=async()=>{const s=await api("/api/system");await api("/api/system/pause?v="+!s.paused,{method:"POST"});refresh()};
+$("#retryall").onclick=async()=>{if(pid){await api(`/api/projects/${pid}/retry-failed`,{method:"POST"});refresh()}};
+$("#jf").onchange=refresh;
+const pct=(d)=>d.total?Math.round(100*d.done/d.total):0;
+async function refresh(){try{
+ const sys=await api("/api/system");$("#sys").innerHTML=`ComfyUI: <b class="${sys.comfyui.ok?'ok':'bad'}">${sys.comfyui.ok?'conectado':'sin conexión'}</b><br>VRAM libre: ${sys.gpu_free_mb??'n/d'} MB<br>Director IA: <b class="${sys.llm_configured?'ok':'bad'}">${sys.llm_configured?'listo':'sin API key'}</b>${sys.paused?'<br><b class="warn">COLA PAUSADA</b>':''}`;
+ $("#banner").innerHTML=(!sys.llm_configured?'<div class="banner">ANTHROPIC_API_KEY no está definida: el director IA y la inspección multimodal no pueden ejecutarse.</div>':"")+(!sys.comfyui.ok?'<div class="banner">ComfyUI no responde en '+esc(sys.comfyui.url)+': no se pueden generar imágenes ni vídeo.</div>':"");
+ if(tab=="home"){const ps=await api("/api/projects");$("#plist").innerHTML="<tr><th>Título</th><th>Estado</th><th>Etapa</th><th></th></tr>"+ps.map(p=>`<tr><td>${esc(p.title)}</td><td><span class="pill">${p.status}</span></td><td class="mut">${esc(p.stage)}${p.error?` <span class="bad">${esc(p.error)}</span>`:""}</td><td><button class="sec" onclick="pid='${p.id}';localStorage.pid=pid;document.querySelector('[data-t=prod]').click()">Abrir</button></td></tr>`).join("")}
+ if(!pid)return;
+ if(tab=="prod"){const p=await api("/api/projects/"+pid);$("#ptitle").textContent=p.title;$("#pstatus").innerHTML=`Estado: <span class="pill">${p.status}</span> · ${esc(p.stage)} · incidencias abiertas: <b class="${p.open_issues?'warn':'ok'}">${p.open_issues}</b>${p.error?`<div class="bad">${esc(p.error)}</div>`:""}`;
+  $("#depts").innerHTML=Object.entries(p.departments).map(([k,d])=>`<div class="row"><b style="width:160px">${k}</b><span class="mut">${d.done}/${d.total} · ${d.running} en curso · ${d.pending} en cola${d.failed?` · <span class="bad">${d.failed} fallidos</span>`:""}</span></div><div class="bar"><i style="width:${pct(d)}%"></i></div>`).join("")||'<span class="mut">Sin trabajos todavía.</span>';
+  $("#shotsum").innerHTML=Object.entries(p.shots_by_status).map(([k,v])=>`<span class="pill">${k}: ${v}</span> `).join("")||'<span class="mut">—</span>';
+  $("#events").innerHTML=(await api(`/api/projects/${pid}/events`)).map(e=>`${new Date(e.created*1000).toLocaleTimeString()} ${esc(e.message)}`).join("<br>")}
+ if(tab=="jobs"){const js=await api("/api/jobs?limit=300"+(pid?"&project_id="+pid:"")+($("#jf").value?"&status="+$("#jf").value:""));$("#jtab").innerHTML="<tr><th>#</th><th>Trabajo</th><th>Tipo</th><th>Estado</th><th>Intentos</th><th>Error</th><th></th></tr>"+js.map(j=>`<tr><td>${j.id}</td><td>${esc(j.label)}</td><td>${j.kind}/${j.resource}</td><td><span class="pill ${j.status=='failed'?'bad':j.status=='done'?'ok':''}">${j.status}</span></td><td>${j.attempts}/${j.max_attempts}</td><td class="bad">${esc((j.error||"").slice(0,120))}</td><td>${j.status=="failed"||j.status=="blocked"?`<button class="sec" onclick="api('/api/jobs/${j.id}/retry',{method:'POST'}).then(refresh)">Reintentar</button>`:j.status=="pending"?`<button class="sec" onclick="api('/api/jobs/${j.id}/cancel',{method:'POST'}).then(refresh)">Cancelar</button>`:""}</td></tr>`).join("")}
+ if(tab=="chars"||tab=="locs"){const k=tab=="chars"?"character":"location";const as=await api(`/api/projects/${pid}/assets?kind=${k}`);$(tab=="chars"?"#gchars":"#glocs").innerHTML=as.map(a=>`<div class="tile"><img src="${a.url}" loading="lazy"><div>${esc(a.ref_id)} ${esc(a.meta.variant||"")}</div></div>`).join("")||'<span class="mut">Todavía no hay imágenes.</span>'}
+ if(tab=="vids"){const sh=await api(`/api/projects/${pid}/shots`);$("#gvids").innerHTML=sh.filter(s=>s.video_path).map(s=>`<div class="tile"><video controls preload="none" src="/files/${pid}/video/${s.video_path.split('/').pop()}"></video><div>${s.id} · <span class="pill ${s.status=='approved'?'ok':s.status=='needs_attention'||s.status=='failed'?'bad':''}">${s.status}</span> · reparaciones: ${s.repairs}</div></div>`).join("")||'<span class="mut">Todavía no hay vídeos.</span>'}
+ if(tab=="issues"){const is=await api(`/api/projects/${pid}/issues`);$("#itab").innerHTML="<tr><th>Plano</th><th>Nivel</th><th>Defecto</th><th>Seg.</th><th>Causa probable</th><th>Acción</th><th>Estado</th></tr>"+is.map(i=>`<tr><td>${esc(i.shot_id)}</td><td>${esc(i.level)}</td><td>${esc(i.code)}<br><span class="mut">${esc(i.message)}</span></td><td>${i.t_start!=null?i.t_start.toFixed?.(1):""}</td><td>${esc(i.cause)}</td><td>${esc(i.action)}</td><td class="${i.status=='fixed'?'ok':i.status=='needs_attention'?'bad':'warn'}">${i.status}</td></tr>`).join("")||"<tr><td>Sin incidencias.</td></tr>"}
+ if(tab=="movie"){const p=await api("/api/projects/"+pid);$("#mv").innerHTML=p.movie?`<video controls style="width:100%;max-width:960px" src="/api/projects/${pid}/movie"></video><p><a href="/api/projects/${pid}/movie" download><button>Exportar MP4</button></a></p>`:"Aún no hay película."}
+}catch(e){console.log(e)}}
+refresh();setInterval(refresh,3000);
+</script></body></html>
