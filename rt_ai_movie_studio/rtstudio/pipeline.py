@@ -111,12 +111,12 @@ class Pipeline:
                                     "seed": seed_for(pid, sh.id, n)}, pid, self._res("tts"), 40, vram_mb=vram_for("tts"),
                             model=family_for("tts"), label=f"tts:{sh.id}"))
             for n, fx in enumerate(sh.sfx):
-                add(JobSpec("sfx", {"prompt": fx, "duration": min(sh.duration, 4), "shot_id": sh.id, "idx": n, "start": 0.0, "kind": "sfx"},
+                add(JobSpec("sfx", {"prompt": fx, "duration": min(sh.duration, 4), "shot_id": sh.id, "idx": n, "start": 0.0, "kind": "sfx", "seed": seed_for(pid, sh.id, "sfx", n)},
                             pid, self._res("sfx"), 30, vram_mb=vram_for("sfx"), model=family_for("sfx"), label=f"sfx:{sh.id}"))
         for sq in b.sequences:
             dur = sum(s.duration for s in shots if s.seq == sq.id)
             add(JobSpec("music", {"prompt": f"{sq.music_mood or b.tone}, anime film score, instrumental", "duration": max(10, dur),
-                                  "seq": sq.id, "kind": "music"}, pid, self._res("music"), 30, vram_mb=vram_for("music"),
+                                  "seq": sq.id, "kind": "music", "seed": seed_for(pid, "music", sq.id)}, pid, self._res("music"), 30, vram_mb=vram_for("music"),
                         model=family_for("music"), label=f"music:seq{sq.id}"))
         ids = self.q.submit(specs)
         return len(ids)
@@ -336,6 +336,7 @@ class Pipeline:
         shots = self.store.shots(pid)
         rep = self.qc.inspect_final(movie, sum(s["duration"] for s in shots), [s["duration"] for s in shots])
         (self._out(pid, "qc") / "final.json").write_text(json.dumps(rep.to_dict(), ensure_ascii=False, indent=2))
+        self.store.resolve_issues(pid, "FINAL")      # el montaje anterior queda superado por esta inspección
         for d in rep.defects:
             self.store.add_issue(pid, "FINAL", d.to_dict(), action="revisar película", status="needs_attention" if d.severity != "minor" else "open")
         pending = [i for i in self.store.issues(pid) if i["status"] == "needs_attention"]

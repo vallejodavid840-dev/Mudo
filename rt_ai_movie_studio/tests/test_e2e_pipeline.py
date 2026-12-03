@@ -145,3 +145,15 @@ def test_long_shot_is_chained_from_last_frame(studio):
     assert video_info(sh["video_path"])["duration"] == pytest.approx(12.0, abs=0.5)
     # primer intento: clip 1 desde el fotograma clave; clips 2 y 3 desde el último fotograma del clip anterior
     assert "keyframes" in calls[0] and "_last.png" in calls[1] and "_last.png" in calls[2]
+
+
+def test_audio_jobs_carry_seed_required_by_workflows(studio):
+    """Regresión real: la plantilla ACE-Step exige {{seed}}; música y SFX deben llevarlo."""
+    st = studio
+    pid = st.store.create_project("S", "-"); st.store.save_bible(pid, BIBLE)
+    st.store.save_shots(pid, [{**shot("x", sfx=["door"]), "id": "S01_001", "seq": 1, "ord": 1}, {**shot("y", location="gym"), "id": "S02_001", "seq": 2, "ord": 1}])
+    st.pool.paused = True
+    st.pipe.plan_production(pid)
+    import json
+    for r in st.db.q("SELECT params FROM jobs WHERE project_id=? AND kind IN ('music','sfx')", (pid,)):
+        assert "seed" in json.loads(r["params"])

@@ -8,6 +8,10 @@ s.backends = {"image": "comfyui", "video": "comfyui", "tts": "command", "music":
 st = Studio(s).start()
 pid = st.store.projects()[0]["id"]
 # solo música: se arreglan sus params para que dependan del backend actual
+import json
+for r in st.db.q("SELECT id,params FROM jobs WHERE project_id=? AND kind='music'", (pid,)):
+    pr = json.loads(r["params"]); pr.setdefault("seed", 11)
+    st.db.conn().execute("UPDATE jobs SET params=? WHERE id=?", (json.dumps(pr), r["id"]))
 n = st.q.retry(project_id=pid); print("reintentados:", n)
 st.store.set_status(pid, status="producing"); st.pipe.advance(pid)
 t = time.time()
