@@ -12,3 +12,11 @@
 - Resultado: muchas chicas, varias con pareja al lado, se sienten representadas; después le llegan muchísimas. David sabe que la canción era para una sola, no para todas.
 - Después se graduaron: quedan graduados con una primera canción hecha en el colegio.
 REGLA: nada de esto va literal en la letra (ni curso, ni Andrés, ni colegio, ni graduación, ni "te amo y más"). No inventar hechos extra.
+
+## Continuación (dictado del usuario) — contexto privado, no va literal en letras
+- La chica se llama Leslie.
+- Al final de la presentación, Leslie le habló: le gustó mucho; preguntó para quién era; David dijo que para ella. Ella: "no tengo palabras", le desea que le vaya bien, lo va a querer mucho como amigo y le pide perdón: su corazón no lo acepta. David: "no importa, tal vez algún día". No llegan a nada.
+- Muchas chicas le dicen que están solteras; David no les hace caso: es muy cerrado, Leslie fue su primer y único amor hasta ahora; no se ha vuelto a enamorar.
+- Antes de la graduación, la profesora le pide a David (y a los R.T) una canción para la despedida del año escolar, para toda la unidad educativa; le van a pagar; aceptan. David la canta para todos. Debe ir explicando las etapas del colegio/de estudiar; creativa; género libre (elegir uno poco cotidiano de la lista de géneros).
+- Después: día de la graduación.
+- REGLA de género: si el usuario no dice el género, elegir uno distinto, creativo, incluso raro pero que encaje; no caer en los cotidianos.
