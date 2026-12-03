@@ -26,3 +26,13 @@ REGLA: nada de esto va literal en la letra (ni curso, ni Andrés, ni colegio, ni
 - Se gradúan. En su casa David escribe una canción que se vuelve conocidísima: llega a la radio y lo manda al top (la que lo hace explotar).
 - Esa canción habla de envidia, codicia, hipocresía, bullying y odio de la gente; cosas que duele escuchar. Es ira/odio hacia la gente, pero llega a la radio: por eso debe ser limpia (sin groserías), con gancho pegajoso, universal, sin nombres.
 - Pendiente (el usuario contará): qué pasó después con la canción.
+
+## Continuación 3 (dictado del usuario) — contexto privado
+- La canción ("Sigan hablando de mí") se corre por los barrios boca a boca; un día suena en la radio mientras David y los R.T comen salchipapa: "mira dónde hemos llegado".
+- Los R.T y David también son de la calle/barrio; tienen amigos y pandillas.
+- Una vecina que odiaba a David (no le caen bien los pandilleros) le regala otra salchipapa "para que después ayude": hipocresía. David solo se ríe: "ah, ok". RECORDAR para una canción futura (la vecina hipócrita de la salchipapa).
+- La canción es famosísima en la radio, pero nadie sabe quién es David: solo voz, sin videoclip.
+- David pertenece a una pandilla: "la ganga" (inicio: lo reclutaron; ahí conoció muchos raperos y gente que cantaba).
+- Un chico le dice a David que su canción es una mierda y que él haría una mejor; David lo ignora (todos medio ebrios). Al irse a casa, el chico, ofendido, llega en moto y dispara hacia David y los suyos (tapado, eran dos). A Alex le pega una bala en el tobillo. David se enfurece.
+- David no sabía que eran de la ganga; luego se revela quién era y David cree saber quién. Saca una canción que insulta a ESA persona (sin nombrarla; no a toda la ganga, para no meterse en problemas graves).
+- El chico, tras la canción, pide perdón a David (dice que estaba consumido por droga/mota), se hinca, y le pide que borre la canción. Por eso la canción debe ser tan fuerte que obligue a alguien a hincarse. Debe ser top.

@@ -45,4 +45,4 @@ ya la cantan sin pensar
 ## Suno (2026-12-03)
 - https://suno.com/song/4161a6e4-cc4d-4ac9-930b-d79a09f7bceb (2:10)
 - https://suno.com/song/88eb7e0f-827e-4290-a45c-6a12c3145b63 (2:08)
-Veredicto del usuario: pendiente.
+Veredicto del usuario: GUSTÓ ("ahora sé por qué sale en la radio").
