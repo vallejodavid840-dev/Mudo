@@ -32,6 +32,7 @@ class Settings:
     keyframe_h: int = 704
     max_clip_seconds: float = 5.0  # duración máxima por plano generado (Wan 2.2 ~5 s)
     native_fps: int = 16           # fps nativo del modelo de vídeo (Wan 2.2); el montaje re-muestrea a `fps`
+    max_shot_seconds: float = 15.0  # un plano más largo que max_clip_seconds se genera encadenando clips
     max_repairs_per_shot: int = 3
     qc_sample_fps: float = 8.0
     # --- backends: kind -> nombre ("comfyui" | "command" | "synthetic") ---

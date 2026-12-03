@@ -1,6 +1,6 @@
 """Orquestador de producción: un clic -> dirección -> planificación masiva -> generación -> QC/reparación -> montaje."""
 from __future__ import annotations
-import hashlib, json, logging, shutil, threading
+import hashlib, json, logging, math, shutil, subprocess, threading
 from pathlib import Path
 from .adapters import get_backend, BackendError
 from .assembly import render_shot, join_sequence, concat_segments, missing_card
@@ -161,9 +161,28 @@ class Pipeline:
         params = {**vp, "negative": vp["negative"] + p.get("extra_negative", ""), "init_image": key["path"],
                   "seed": seed_for(pid, sid, "video", attempt), "seconds": seconds, "length": int(round(seconds * native / 4)) * 4 + 1,
                   "video_fps": native, "motion": 0.6 if p.get("reduce_motion") else 1.0, "width": self.s.width, "height": self.s.height}
-        files = get_backend(self.s, "video").run("video", params, self._out(pid, "video"))
-        dst = self._out(pid, "video") / f"{sid}_a{attempt}{files[0].suffix}"
-        shutil.move(files[0], dst)
+        be = get_backend(self.s, "video")
+        vdir = self._out(pid, "video")
+        n = max(1, math.ceil(seconds / self.s.max_clip_seconds - 1e-6))
+        clips, init = [], key["path"]
+        for i in range(n):           # planos largos: clip i+1 arranca del último fotograma del clip i
+            cp = {**params, "init_image": init, "seconds": seconds / n, "length": int(round(seconds / n * native / 4)) * 4 + 1,
+                  "seed": seed_for(pid, sid, "video", attempt, i)}
+            f = be.run("video", cp, vdir)[0]
+            clips.append(f)
+            if i < n - 1:
+                init = str(vdir / f"{sid}_a{attempt}_c{i}_last.png")
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-sseof", "-0.2", "-i", str(f), "-update", "1", "-frames:v", "1", init], check=True)
+        dst = vdir / f"{sid}_a{attempt}{clips[0].suffix}"
+        if n == 1:
+            shutil.move(clips[0], dst)
+        else:
+            lst = vdir / f"{sid}_a{attempt}_clips.txt"
+            lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c:v", "libx264", "-preset", "veryfast",
+                                "-crf", "16", "-pix_fmt", "yuv420p", str(dst)], capture_output=True, text=True)
+            if r.returncode:
+                raise RuntimeError(f"unión de clips falló: {r.stderr[-300:]}")
         self.store.add_asset(pid, "video", sid, dst, {"attempt": attempt, "params": {k: v for k, v in params.items() if k != "init_image"}})
         self.store.update_shot(pid, sid, status="generated", video_path=str(dst))
         return {"path": str(dst)}

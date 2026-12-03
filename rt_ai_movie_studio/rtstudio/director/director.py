@@ -30,7 +30,7 @@ SEQ_PROMPT = """Biblia (resumen): personajes={chars}; localizaciones={locs}.
 Secuencia a desarrollar: {seq}
 Escribe el guion y divide en planos. JSON:
 {{"screenplay": "texto de guion de la secuencia con acotaciones y diálogos",
- "shots": [{{"duration": number (segundos, máximo {maxd}), "location": "id", "characters": ["ids presentes"],
+ "shots": [{{"duration": number (segundos, máximo {maxd}; los planos largos se encadenan), "location": "id", "characters": ["ids presentes"],
    "shot_type": "wide|medium|close-up|extreme close-up|over-the-shoulder|low angle|high angle",
    "camera_move": "static|pan left|pan right|tilt up|tilt down|dolly in|dolly out|tracking|orbit",
    "action": "qué ocurre visualmente, concreto, en inglés",
@@ -67,7 +67,7 @@ class Director:
         err = ""
         for _ in range(3):
             data = self.llm.json(SYS, SEQ_PROMPT.format(chars=chars, locs=locs, seq=seq.model_dump_json(),
-                                                        maxd=self.s.max_clip_seconds, hint=seq.shots_hint) + err)
+                                                        maxd=self.s.max_shot_seconds, hint=seq.shots_hint) + err)
             try:
                 shots = self._validate(bible, seq.id, data.get("shots", []))
                 return data.get("screenplay", ""), shots
@@ -85,7 +85,7 @@ class Director:
                 raise ValueError(f"localización desconocida '{s.location}' en plano {i}")
             s.characters = [c for c in s.characters if c in ids]
             s.dialogue = [d for d in s.dialogue if d.character in ids]
-            s.duration = max(1.0, min(float(s.duration), self.s.max_clip_seconds))
+            s.duration = max(1.0, min(float(s.duration), self.s.max_shot_seconds))
             s.id = f"S{seq_id:02d}_{i:03d}"
             out.append(s)
         if not out:

@@ -76,3 +76,9 @@ def test_repair_escalation_and_routing():
     assert ids.regen_keyframe and "different hairstyle" in ids.extra_negative
     assert [p.target for p in plan_repair([{"code": "audio_clipping", "severity": "major"}, {"code": "glitch", "severity": "major"}], 1)] == ["audio", "video"]
     assert plan_repair([{"code": "continuity_break", "severity": "minor"}], 1) == []    # menores no disparan regeneración
+
+
+def test_single_shot_sequence_with_music(media, tmp_path):
+    a = assembly.render_shot(media / "key.mp4", [], tmp_path / "a.mp4", 320, 180, 24)
+    seg = assembly.join_sequence([a], [], tmp_path / "s.mp4", media / "long.wav")
+    assert video_info(seg)["has_audio"] and video_info(seg)["duration"] == pytest.approx(2.0, abs=0.2)

@@ -120,3 +120,28 @@ def test_resume_after_restart(studio, tmp_path, monkeypatch):
         assert wait(st2, pid)["status"] in ("done", "done_with_issues")
     finally:
         st2.stop()
+
+
+def test_long_shot_is_chained_from_last_frame(studio):
+    """Plano de 12 s con max_clip 5 s -> 3 clips de 4 s; cada uno arranca del último fotograma del anterior."""
+    st = studio
+    calls = []
+    orig = InjectingBackend.run
+    def spy(self, kind, params, out_dir):
+        if kind == "video": calls.append(params["init_image"])
+        return orig(self, kind, params, out_dir)
+    InjectingBackend.run = spy
+    try:
+        st.s.max_clip_seconds = 5.0
+        pid = st.store.create_project("L", "-")
+        st.store.save_bible(pid, BIBLE)
+        st.store.save_shots(pid, [{**shot("aki walks"), "id": "S01_001", "seq": 1, "ord": 1, "duration": 12.0},
+                                  {**shot("x"), "id": "S02_001", "seq": 2, "ord": 1, "duration": 2.0, "location": "gym"}])
+        st.pipe.start(pid)
+        assert wait(st, pid)["status"] in ("done", "done_with_issues")
+    finally:
+        InjectingBackend.run = orig
+    sh = st.store.shot(pid, "S01_001")
+    assert video_info(sh["video_path"])["duration"] == pytest.approx(12.0, abs=0.5)
+    # primer intento: clip 1 desde el fotograma clave; clips 2 y 3 desde el último fotograma del clip anterior
+    assert "keyframes" in calls[0] and "_last.png" in calls[1] and "_last.png" in calls[2]

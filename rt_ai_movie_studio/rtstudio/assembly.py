@@ -86,7 +86,8 @@ def join_sequence(shot_files: list[Path], transitions: list[str], out: Path, mus
         parts.append("[mus][sc]sidechaincompress=threshold=0.03:ratio=10:attack=20:release=400[duck]")
         parts.append("[dlg][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[afin]")
         aacc = "[afin]"
-    cmd += ["-filter_complex", ";".join(parts), "-map", vacc, "-map", aacc, *_venc(), str(out)]
+    raw = lambda x: x.strip("[]") if x[1:2].isdigit() and ":" in x else x   # entrada directa (p.ej. [0:v]) se mapea sin corchetes
+    cmd += ["-filter_complex", ";".join(parts), "-map", raw(vacc), "-map", raw(aacc), *_venc(), str(out)]
     _run(cmd)
     return out
 
