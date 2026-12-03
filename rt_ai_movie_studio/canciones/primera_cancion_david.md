@@ -1,51 +1,35 @@
-# Primera canción de David v4 — formato de la referencia del usuario (líneas largas ~16 sílabas, rima única en -á)
+# Primera canción de David v5 — pasada por autocrítica anti-IA
 Voz DAVID1, audio_influence 0.8–0.9. Esperando "dale".
 
 ## ESTILO MUSICAL (EN)
-Light chill corrido tumbado, 85-90 BPM, mellow acoustic requinto guitar loop, soft kick and snare, warm light bass, calm relaxed humble delivery, young and honest tone, simple basic instrumental. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
+Corrido tumbado, melancholic but relaxed, around 88 BPM, requinto and bajo sexto guitars playing a simple repeating pattern, sparse trap hi-hats, soft 808 bass, raw conversational delivery close to the mic, slightly imperfect and human, not polished. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
 
 ## LETRA
 [Verse 1 - Male lead]
-Dieciséis años no más y ya me toca aguantar
-Desde el salón hasta la casa nadie me va a regalar
-Mi vieja se va temprano y se acuesta sin descansar
-Mi viejo llega callado y aun así sabe ayudar
-Yo no tengo mucho, compa, pero tampoco voy a rogar
-Lo poco que hay en mi mesa lo traje sin pedir más
-Dicen que soy muy chavalo, que me falta mucho andar
-Pero el que empieza temprano más rápido va a llegar
+Me sudan las manos, compa, y no es por el calor de acá
+Ensayé toda la noche con el espejo nomás
+Y el espejo no se rió, qué más puedo pedirle ya
+Si repruebo, que sea cantando y no callado atrás
+En mi casa no sobra nada, pero el pan no falta jamás
+Mi viejo llega y se duerme con los zapatos sin cenar
+Yo no prometo nada, solo digo que voy a intentar
+Y si sale mal, mañana hay clase igual, a madrugar
 
 [Chorus - Male lead]
-Lo que se gana a pulso nadie lo puede quitar
-Y lo que te dan de regalo tarde o temprano se va
-Diez mil personas mirando y yo no pienso temblar
-Si hoy me toca el momento, hoy me toca demostrar
+Yo no dije que era fácil, ni tampoco que fuera ya
+Pero aquí estoy parado y de aquí no me van a bajar
+Que repartan los aplausos o los tomates, da igual
+Yo vine a decir lo mío, lo demás lo dirán allá
 
 [Verse 2 - Male lead]
-Del sur me traje la calma y las ganas de trabajar
-Aquí se aprende temprano que nada viene de más
-En la escuela me enseñaron que hay que estudiar y callar
-Pero en mi casa aprendí que también hay que luchar
-Lealtad pa'l que me escucha, respeto pa' mi lugar
-Al que me tiende la mano le devuelvo sin cobrar
-No quiero ser el más grande, solo quiero ser real
-Y que cuando me recuerden digan que supe cantar
-
-[Chorus - Male lead]
-Lo que se gana a pulso nadie lo puede quitar
-Y lo que te dan de regalo tarde o temprano se va
-Diez mil personas mirando y yo no pienso temblar
-Si hoy me toca el momento, hoy me toca demostrar
-
-[Verse 3 - Male lead]
-Allá arriba hay uno que habla mucho sin pensar
-Jura con la mano al pecho y se le olvida al llegar
-Su nombre no lo menciono, lo sabe todo el lugar
-Se sentó en la silla grande sin saber qué es trabajar
-Yo solo canto mi parte, que lo escuche el que sepa escuchar
+Hay un señor de corbata que promete y promete más
+Y a la semana siguiente ni se acuerda, a ver quién le va a cobrar
+Dicen que tiene estudios, yo creo que tiene apellido nomás
+Que levante la mano el que lo haya visto sudar
+No voy a decir su nombre, no hace falta, usted ya sabe de quién va
 
 [Final Chorus - Male lead]
-Lo que se gana a pulso nadie lo puede quitar
-Y el que subió sin ganarla, la silla le va a pesar
-Diez mil personas mirando y no me voy a callar
-Hoy me tocó el momento y ya nadie lo va a parar
+Yo no dije que era fácil, ni tampoco que fuera ya
+Pero aquí estoy parado y de aquí no me van a bajar
+Los aplausos pa' mi gente y los tomates pa'l de allá
+Yo vine a decir lo mío, y ya lo dije, así que ya
