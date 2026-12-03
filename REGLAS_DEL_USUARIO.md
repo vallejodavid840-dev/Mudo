@@ -71,3 +71,16 @@ Fuente: todo lo que el usuario ha dicho en la conversación, en orden de importa
 ## J. ESTADO
 - Canciones entregadas y descartadas: "El Fantasma de la Cuenta" (historia paso a paso), "Las Leyes de la Gente" (infantil), "Segunda Llamada" (no wow), "Con Mi Nombre No Se Juega" v1 (no se entiende) y v2 ("bien pero no wow"). Última: "Otra Vez" (a la espera de opinión).
 - Todo lo aprendido de las referencias está en `analisis/` (fórmulas por género, `_LEXICO.md`, `_CHECKLIST_ENTREGA.md`).
+
+## K. CORRIDOS TUMBADOS (lo que el usuario explicó después)
+- Cada corrido debe EXPLICAR algo (tesis clara, como "Ni el Presidente") y llevar EGO ("yo fui primero", sacarle el dedo medio al mundo). Solo el corrido romántico baja el ego.
+- Tipos: superación, presumir (lo que tengo, lo que logré, a quién ayudé), tiradera, historia (solo si lo pide), romance. Narcocorrido: no.
+- Dureza real y concreta; ego duro con groserías; frases cortas de actitud con humor crudo ("no necesito morras, necesito plata", "disfruto lo malo").
+- Amenaza CAMUFLADA ("pues vengan, los espero"), sin decir "te voy a matar".
+- Afirmaciones directas, sin explicar ni narrar movimientos ("llegué, me senté, miré al cielo").
+- Lógica línea por línea: ¿quién/qué/cómo?, ¿por qué esta palabra? Nada de rima forzada, nada de copiar sus ejemplos para agradarle, nada de cantar sobre cantar ni de cliché religioso.
+- Parte tranquila al final solo si se gana, no de relleno.
+- Antes de entregar: auditar cada línea y ajustar hasta que se vea top.
+
+## L. GÉNEROS
+- Taxonomía de 2,453 géneros en `analisis/taxonomia/` (buscador `buscar_genero.py`): ubicar el género exacto de cada referencia y usarlo en el prompt de estilo.
