@@ -1,5 +1,8 @@
 # Guía propia para escribir canciones para Suno
 
+> **Prioridad:** si algo de esta guía choca con `docs/REGLAS_CANCIONES_SUNO.md` (reglas del usuario), mandan las del usuario.
+> Ejemplo: el usuario NO quiere intro ni outro, así que no se usa `[Outro][Fade Out][End]`; la letra termina en el último coro.
+
 Fuente: guías de la comunidad (no la documentación oficial de Suno; no pude confirmarlas contra su centro de ayuda).
 Verificar siempre en el Modo Personalizado (Custom Mode) los límites reales de la versión que se use.
 
