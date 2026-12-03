@@ -41,3 +41,8 @@ Te quiero aunque no me quieras
 y te quiero si te vas
 Pido que seas feliz
 y yo cantando aquí atrás
+
+## Generada en Suno (2026-12-03, v6, DAVID1, audio_influence 0.85, sin etiquetas)
+- https://suno.com/song/f47b5e7e-c11d-4cf5-a52b-cee0c6a3f1e8 (2:10)
+- https://suno.com/song/fa95edcd-407c-4de2-99fc-1aeea783f387 (2:06)
+Veredicto del usuario: pendiente.

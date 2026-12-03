@@ -62,3 +62,8 @@ Lo humano: detalles concretos y raros, humor, duda, hablar a alguien, ironía en
 8. Problema de Suno: en líneas largas acelera/fuerza para encajar y se desincroniza. Mantener líneas de longitud pareja y cantables a un mismo ritmo; pedir "same steady flow, no tempo changes, relaxed delivery".
 9. Ejemplo de cómo el usuario resume una historia de vida (solo para entender el nivel): "de niño trabajaba pa' comprarme mis cosas, siempre fiel a Dios" — hechos lógicos y directos, no rutinas.
 10. No crear letra hasta que el usuario cuente la nueva historia y lo pida.
+
+## Reglas del usuario (generación directa)
+- NUNCA poner etiquetas tipo [Chorus - Male lead] / [Verse] en la letra enviada a Suno: al usuario no le gustan (voces sueltas). Solo versos separados por líneas en blanco, escritos completos (sin "(igual que el primero)").
+- Cuando el usuario dice "dale, hazlo" y "ya no me mandes la letra": generar directo en Suno con DAVID1 y entregar solo los enlaces para escuchar. Él escucha y juzga.
+- Si no le gusta: analizar a fondo (historia, contexto, palabras, sílabas) y NUNCA repetir ese error. Si dice "brutal/increíble": analizar qué funcionó y repetirlo más. Registrar ambos en docs/APRENDIZAJES_CANCIONES.md.
