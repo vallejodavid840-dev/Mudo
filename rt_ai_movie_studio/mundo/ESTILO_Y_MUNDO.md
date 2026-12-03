@@ -5,8 +5,11 @@ Se combina con `docs/REGLAS_CANCIONES_SUNO.md`, `docs/REGLAS_MAESTRAS_SUNO.md`, 
 Si algo choca, mandan las órdenes más recientes y las del encargo concreto.
 
 ## El mundo (datos dados)
-- Los integrantes de R.T son de la **zona sur**. Aunque en las canciones no lo dicen de forma explícita, el usuario lo comenta para que Claude lo tenga presente por si en algún momento lo usa.
-- Falta saber: zona sur de qué ciudad o país (preguntar, no suponer).
+- Es un **mundo ficticio**: no existe en la vida real, no es un país con nombre (no es Ecuador ni ningún otro). No tiene nombre.
+- Tiene **4 zonas**: **sur, norte, este y oeste**.
+- **David y los integrantes de R.T viven en la zona sur.** En las canciones no lo dicen de forma explícita; el usuario lo comenta para que Claude lo tenga presente por si en algún momento lo usa.
+- **David** es un chico tranquilo, un joven. (El usuario dijo que explicará más después.)
+- Falta: cómo es cada zona (norte, este, oeste), quiénes viven ahí y por dónde empiezan las canciones. El usuario lo cuenta después.
 - El usuario va a contar "la historia" y "el mundo" por partes; Claude lo guarda todo en `mundo/`.
 
 ## Reglas nuevas de estilo
@@ -18,7 +21,10 @@ Si algo choca, mandan las órdenes más recientes y las del encargo concreto.
 6. **Si el usuario dice "no me gustó":** no parchar. Crear una canción NUEVA y **identificar por qué no gustó**, con base en lo que ya dijo que sí y que no. Solo si dice "cámbiale aquí" se edita esa parte.
 7. **Claude propone el género.** Cuando el usuario cuente una historia, Claude dice qué género y qué ritmo encaja y arma el estilo para Suno. Ser variado y abierto; al usuario le gustan las cosas nuevas. Si pide "cumbia" y encaja, cumbia; si no encaja, proponer otro género que sí.
 8. **Estar metido en el mundo:** ser muy inteligente, muy mentalizado, abierto a todo.
-9. Conceptos de gancho que no son historia (como el "7") son válidos: pegadizo por la idea, no por narrar.
+9. **El coro no cuenta la historia literalmente.** Si el usuario cuenta una historia, el coro no debe decir eso tal cual: debe ser creativo (idea, imagen, doble sentido, gancho) y la historia va en los versos.
+10. **En tiraderas, camuflar:** no mencionar nombres. Se dice sin nombrar, de modo que la persona sepa perfectamente quién es con solo escuchar.
+11. **Ser muy, muy creativo,** también con los coros.
+12. Conceptos de gancho que no son historia (como el "7") son válidos: pegadizo por la idea, no por narrar.
 
 ## Cómo encajan con reglas anteriores
 - La regla vieja "sin cuentos salvo que diga historia" sigue: cuando el usuario cuenta una historia, la canción puede contarla. Si no, vibra y gancho.
@@ -26,4 +32,4 @@ Si algo choca, mandan las órdenes más recientes y las del encargo concreto.
 - Con las voces: cada integrante suena como el suyo (ver `docs/VOZ_DAVID_RT.md`).
 
 ## Pendiente
-- El usuario va a contar la historia y el mundo. Claude responde cuando esté listo para recibirla.
+- El usuario va a contar por dónde empiezan las canciones, más sobre David y sobre las otras zonas. Claude lo guarda todo aquí.
