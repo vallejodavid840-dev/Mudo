@@ -35,6 +35,8 @@ for j in st.q.list(pid):
     if j["status"] in ("failed", "blocked"): print("  ", j["label"], j["status"], j["attempts"], (j["error"] or "")[:160].replace("\n", " "))
 print("  incidencias:", [(i["code"], i["status"]) for i in st.store.issues(pid)])
 
+wait(lambda: st.store.project(pid)["status"] in ("done", "done_with_issues", "error"), 300)   # que termine el montaje de la fase A
+print("  (fase A cerrada con película parcial, estado:", st.store.project(pid)["status"], ")")
 s.comfy_models.update(GOOD)                                           # --- Fase B: recuperación
 t1 = time.time()
 st.q.retry(project_id=pid)

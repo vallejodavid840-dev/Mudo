@@ -275,8 +275,9 @@ class Pipeline:
             if shots and all(s["status"] in TERMINAL_SHOT for s in shots):
                 if self.q.open_count(pid, exclude_kinds=("assemble", "final_qc")) == 0:
                     self.store.set_status(pid, stage="montaje")
-                    self.q.submit([JobSpec("assemble", {}, pid, CPU, 99, label="assemble", max_attempts=2),
-                                   ])
+                    # salt = nº de montajes previos: tras reintentar planos se vuelve a montar (sin él, la deduplicación lo impediría)
+                    run = self.db.one("SELECT COUNT(*) n FROM jobs WHERE project_id=? AND kind='assemble'", (pid,))["n"]
+                    self.q.submit([JobSpec("assemble", {"run": run}, pid, CPU, 99, label="assemble", max_attempts=2, salt=f"run{run}")])
                     self.store.set_status(pid, status="assembling")
 
     # ------------------------------------------------------------------ montaje + QC final
@@ -307,7 +308,7 @@ class Pipeline:
         concat_segments(segs, movie)
         self.store.add_asset(pid, "movie", "final", movie)
         self.store.set_status(pid, status="qc_final", stage="inspección final")
-        self.q.submit([JobSpec("final_qc", {}, pid, CPU, 99, label="final_qc")])
+        self.q.submit([JobSpec("final_qc", {"run": job["params"].get("run", 0)}, pid, CPU, 99, label="final_qc", salt=f"run{job['params'].get('run', 0)}")])
         return {"movie": str(movie), "missing": missing}
 
     def h_final_qc(self, job):
