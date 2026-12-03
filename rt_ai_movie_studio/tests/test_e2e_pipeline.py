@@ -55,6 +55,7 @@ class InjectingBackend(SyntheticBackend):
 def studio(tmp_path, monkeypatch):
     s = Settings(); s.data_dir = tmp_path; s.projects_dir.mkdir(parents=True, exist_ok=True)
     s.width, s.height, s.fps, s.native_fps = 320, 180, 24, 24
+    s.keyframe_w, s.keyframe_h = 320, 180
     s.max_repairs_per_shot = 2; s.retry_backoff_s = 0.1
     s.backends = {k: "synthetic" for k in ("image", "video", "tts", "music", "sfx")}
     s.use_vlm_qc = False

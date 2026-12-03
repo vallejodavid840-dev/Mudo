@@ -27,8 +27,21 @@ class Studio:
         self.pipe = Pipeline(settings, self.db, self.store, self.q, self.llm)
         self.pool = WorkerPool(self.q, self.pipe.handlers(), settings, self.pipe.on_event)
 
+    def _supervise(self):
+        import time
+        while not self.pool._stop.is_set():
+            try:
+                for p in self.store.projects():
+                    if p["status"] == "producing":
+                        self.pipe.advance(p["id"])
+            except Exception:
+                logging.getLogger("rt.supervisor").exception("supervisor")
+            self.pool._stop.wait(5)
+
     def start(self):
         self.pool.start()
+        import threading
+        threading.Thread(target=self._supervise, name="supervisor", daemon=True).start()
         for p in self.store.projects():                       # reanudar producciones interrumpidas
             if p["status"] in ("producing", "assembling", "qc_final", "directing"):
                 self.pipe.advance(p["id"])

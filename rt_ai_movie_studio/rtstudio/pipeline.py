@@ -101,7 +101,7 @@ class Pipeline:
             kp = keyframe_prompt(b, sh)
             deps = [char_idx[c] for c in sh.characters if c in char_idx] + ([loc_idx[sh.location]] if sh.location in loc_idx else [])
             ki = add(JobSpec("image", {**kp, "out_kind": "keyframe", "ref_id": sh.id, "shot_id": sh.id, "seed": seed_for(pid, sh.id, "kf"),
-                                       "width": S.width, "height": S.height}, pid, self._res("image"), 70, dep_idx=deps,
+                                       "width": S.keyframe_w, "height": S.keyframe_h}, pid, self._res("image"), 70, dep_idx=deps,
                              vram_mb=vram_for("image"), model=family_for("image"), label=f"keyframe:{sh.id}"))
             vi = add(JobSpec("video", {"shot_id": sh.id, "attempt": 0, "seconds": sh.duration}, pid, self._res("video"), 60, dep_idx=[ki],
                              vram_mb=vram_for("video"), model=family_for("video"), label=f"video:{sh.id}"))
@@ -257,6 +257,7 @@ class Pipeline:
     # ------------------------------------------------------------------ avance del proyecto
     def advance(self, pid):
         with self._adv:
+            self.q.propagate()
             p = self.store.project(pid)
             if not p or p["status"] != "producing":
                 return

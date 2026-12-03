@@ -66,6 +66,11 @@ class JobQueue:
             WHERE status='blocked' AND NOT EXISTS(SELECT 1 FROM job_deps d JOIN jobs p ON p.id=d.dep_id
                 WHERE d.job_id=jobs.id AND p.status IN ('failed','cancelled','blocked'))""")
 
+    def propagate(self):
+        """Marca como 'blocked' (o desbloquea) los dependientes sin esperar al siguiente claim."""
+        with self.db.tx() as c:
+            self._propagate(c)
+
     def claim(self, resource: str, vram_free_mb: int = 10**9, loaded_model: str = "") -> dict | None:
         now = time.time()
         with self.db.tx() as c:

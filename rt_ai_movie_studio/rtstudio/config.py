@@ -28,6 +28,8 @@ class Settings:
     width: int = 1280
     height: int = 720
     fps: int = 24
+    keyframe_w: int = 1216          # fotograma clave SDXL en 16:9 (múltiplos de 64); Wan lo reescala al tamaño del vídeo
+    keyframe_h: int = 704
     max_clip_seconds: float = 5.0  # duración máxima por plano generado (Wan 2.2 ~5 s)
     native_fps: int = 16           # fps nativo del modelo de vídeo (Wan 2.2); el montaje re-muestrea a `fps`
     max_repairs_per_shot: int = 3
@@ -38,7 +40,7 @@ class Settings:
     comfy_url: str = "http://127.0.0.1:8188"
     workflows_dir: Path = Path("workflows")
     comfy_models: dict = field(default_factory=lambda: {
-        "image_checkpoint": "SD1.5/AOM3A1_orangemixs.safetensors",
+        "image_checkpoint": "animagine-xl-4.0.safetensors",
         "wan_high": "Wan2.2/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
         "wan_low": "Wan2.2/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
         "wan_text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",

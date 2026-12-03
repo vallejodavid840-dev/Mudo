@@ -9,7 +9,7 @@ from rtstudio.config import Settings
 d = pathlib.Path("/tmp/rtreal"); shutil.rmtree(d, ignore_errors=True)
 s = Settings.load(str(d)); s.width, s.height, s.fps, s.native_fps = 832, 480, 16, 16
 s.backends = {"image": "comfyui", "video": "comfyui", "tts": "command", "music": "command", "sfx": "command"}
-s.max_repairs_per_shot = 1; s.retry_backoff_s = 2; s.use_vlm_qc = False
+s.max_repairs_per_shot = 1; s.retry_backoff_s = 2; s.keyframe_w, s.keyframe_h = 1216, 704; s.use_vlm_qc = False
 GOOD = dict(s.comfy_models)
 st = Studio(s).start()
 pid = st.store.create_project("Prueba real", "-")
