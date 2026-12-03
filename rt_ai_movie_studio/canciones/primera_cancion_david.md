@@ -39,4 +39,4 @@ aunque sea lejos de mí
 ## Suno (2026-12-03)
 - https://suno.com/song/72898b4b-d76e-4d5b-a897-75d3bf38ad66 (2:00)
 - https://suno.com/song/2d4b1f8c-6ae8-4185-a915-735469d0162f (1:47)
-Veredicto del usuario: pendiente.
+Veredicto del usuario: LETRA APROBADA ("ahora sí entendiste"). Música: correcta pero poco creativa. Falta que elija versión 1 o 2.
