@@ -1,35 +1,43 @@
-# Primera canción de David v5 — pasada por autocrítica anti-IA
-Voz DAVID1, audio_influence 0.8–0.9. Esperando "dale".
+# Primera canción de David v6 — balada de una sola guitarra ("Aunque no sea junto a mí")
+Contexto en mundo/HISTORIA_DAVID_PRIMERA_CANCION.md (NO literal en la letra).
+Voz DAVID1 (da732e81-c478-455c-ac39-d6bf179da601), audio_influence 0.8–0.9. Esperando "dale" para Suno.
 
 ## ESTILO MUSICAL (EN)
-Corrido tumbado, melancholic but relaxed, around 88 BPM, requinto and bajo sexto guitars playing a simple repeating pattern, sparse trap hi-hats, soft 808 bass, raw conversational delivery close to the mic, slightly imperfect and human, not polished. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
+Intimate romantic Spanish ballad, one single acoustic nylon-string guitar only, gentle fingerpicked arpeggios, nothing else: no bass, no drums, no percussion, no strings, no piano, no synths, no pads. Slow tender tempo around 70 BPM, soft warm sincere delivery, close to the mic, slightly imperfect and human. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
 
 ## LETRA
 [Verse 1 - Male lead]
-Me sudan las manos, compa, y no es por el calor de acá
-Ensayé toda la noche con el espejo nomás
-Y el espejo no se rió, qué más puedo pedirle ya
-Si repruebo, que sea cantando y no callado atrás
-En mi casa no sobra nada, pero el pan no falta jamás
-Mi viejo llega y se duerme con los zapatos sin cenar
-Yo no prometo nada, solo digo que voy a intentar
-Y si sale mal, mañana hay clase igual, a madrugar
+Nada tengo que ofrecerte
+solo esta voz pa' quererte
+Sé que no soy lo que miras
+y aun así mi voz suspira
+Cuando te veo, me callo
+y por dentro voy gritando
 
 [Chorus - Male lead]
-Yo no dije que era fácil, ni tampoco que fuera ya
-Pero aquí estoy parado y de aquí no me van a bajar
-Que repartan los aplausos o los tomates, da igual
-Yo vine a decir lo mío, lo demás lo dirán allá
+Te quiero aunque no me quieras
+aunque me cierres la puerta
+Pido que seas feliz
+aunque no sea junto a mí
 
 [Verse 2 - Male lead]
-Hay un señor de corbata que promete y promete más
-Y a la semana siguiente ni se acuerda, a ver quién le va a cobrar
-Dicen que tiene estudios, yo creo que tiene apellido nomás
-Que levante la mano el que lo haya visto sudar
-No voy a decir su nombre, no hace falta, usted ya sabe de quién va
+Tu risa me desordena
+y no quiero que se ordene
+Y si alguien hoy te acompaña
+que te cuide, que te valga
+Yo me quedo con lo mío
+con este amor sin destino
+No te pido que lo entiendas
+solo que no lo detengas
+
+[Chorus - Male lead]
+Te quiero aunque no me quieras
+aunque me cierres la puerta
+Pido que seas feliz
+aunque no sea junto a mí
 
 [Final Chorus - Male lead]
-Yo no dije que era fácil, ni tampoco que fuera ya
-Pero aquí estoy parado y de aquí no me van a bajar
-Los aplausos pa' mi gente y los tomates pa'l de allá
-Yo vine a decir lo mío, y ya lo dije, así que ya
+Te quiero aunque no me quieras
+y te quiero si te vas
+Pido que seas feliz
+y yo cantando aquí atrás
