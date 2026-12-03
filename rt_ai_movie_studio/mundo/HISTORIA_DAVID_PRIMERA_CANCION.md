@@ -20,3 +20,9 @@ REGLA: nada de esto va literal en la letra (ni curso, ni Andrés, ni colegio, ni
 - Antes de la graduación, la profesora le pide a David (y a los R.T) una canción para la despedida del año escolar, para toda la unidad educativa; le van a pagar; aceptan. David la canta para todos. Debe ir explicando las etapas del colegio/de estudiar; creativa; género libre (elegir uno poco cotidiano de la lista de géneros).
 - Después: día de la graduación.
 - REGLA de género: si el usuario no dice el género, elegir uno distinto, creativo, incluso raro pero que encaje; no caer en los cotidianos.
+
+## Continuación 2 (dictado del usuario) — contexto privado
+- Al cantar la canción de despedida, a David lo abuchean (bullying; gente a la que no le gusta ver brillar: "bájalo"). Algo le llega al corazón: ira guardada, no dice nada, solo baja del escenario. Los chicos le dicen que estuvo bien y que ya le pagaron; pero David no quería el pago: quería el aplauso de todos y no lo tuvo.
+- Se gradúan. En su casa David escribe una canción que se vuelve conocidísima: llega a la radio y lo manda al top (la que lo hace explotar).
+- Esa canción habla de envidia, codicia, hipocresía, bullying y odio de la gente; cosas que duele escuchar. Es ira/odio hacia la gente, pero llega a la radio: por eso debe ser limpia (sin groserías), con gancho pegajoso, universal, sin nombres.
+- Pendiente (el usuario contará): qué pasó después con la canción.

@@ -16,3 +16,7 @@ Qué mejorar en la música (crítica del usuario): sonó correcta pero poco crea
 - v3/v4: copiaban el formato de referencia sin alma; sonaban a IA.
 - v5: inventaba hechos (espejo, "en mi casa no sobra nada"), imágenes que no se entendían, rutinas.
 - v6 "Aunque no sea junto a mí": rimas flojas, "yo cantando aquí atrás" y "tu risa me desordena" no se entendían; faltó el wow.
+
+## Despedida "La vida es nuestro salón" (calypso): GUSTÓ
+- Funcionó: letra entendible, género creativo. Crítica: sonó con acento argentino y usé "pa'" que no encajaba en lo escolar. REGLA: español neutro; NO usar "pa'" (escribir "para"), evitar voseo/modismos regionales. (El acento lo decide Suno/voz; mantener palabras neutras y pedir "neutral Latin American Spanish accent" en el estilo.)
+- Duración: las canciones salieron cortas (~1:25). El usuario espera largas; planear 3 estrofas + estribillo repetido para ~2:30-3:00.
