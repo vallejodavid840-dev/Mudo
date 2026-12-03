@@ -1,54 +1,51 @@
-# Primera canción de David — "Se gana, nunca se da" (v3)
-Referencia del usuario: corrido tumbado tipo "Ahí nomás, es el Hernán" (primera persona, voz humilde, frases llanas, rima única en -á, filosofía de vida).
-v1 y v2 fueron rechazadas. Esta v3 sigue la referencia: monorrima en -á (agudas), 7 sílabas reales + aguda = 8 métricas.
-Voz: DAVID1 (da732e81-c478-455c-ac39-d6bf179da601), audio_influence 0.8–0.9. Esperando "dale".
+# Primera canción de David v4 — formato de la referencia del usuario (líneas largas ~16 sílabas, rima única en -á)
+Voz DAVID1, audio_influence 0.8–0.9. Esperando "dale".
 
 ## ESTILO MUSICAL (EN)
-Light chill corrido tumbado with melodic hip hop feel, 85-90 BPM, mellow acoustic requinto guitar loop, soft kick and snare, warm light bass, calm relaxed humble delivery, young and honest tone, simple and basic instrumental. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
+Light chill corrido tumbado, 85-90 BPM, mellow acoustic requinto guitar loop, soft kick and snare, warm light bass, calm relaxed humble delivery, young and honest tone, simple basic instrumental. Solo voice, no harmonies, no backing vocals, no choir, no autotune, no screams, same steady flow, no tempo changes. Starts immediately with the vocal, no intro. Ends right after the final chorus, no outro, no fade out.
 
 ## LETRA
 [Verse 1 - Male lead]
-Diez mil me ven respirar
-y no me dejo asustar
-Sin trampas yo voy a pasar
-lo que otros quieren comprar
-Del sur me vine a parar
-con la frente pa' mirar
-Si me toca batallar
-me toca y vuelvo a empezar
+Dieciséis años no más y ya me toca aguantar
+Desde el salón hasta la casa nadie me va a regalar
+Mi vieja se va temprano y se acuesta sin descansar
+Mi viejo llega callado y aun así sabe ayudar
+Yo no tengo mucho, compa, pero tampoco voy a rogar
+Lo poco que hay en mi mesa lo traje sin pedir más
+Dicen que soy muy chavalo, que me falta mucho andar
+Pero el que empieza temprano más rápido va a llegar
 
 [Chorus - Male lead]
-Se gana, nunca se da
-lo que hay que saber guardar
-Con calma y sin apurar
-que el tiempo sabe pagar
+Lo que se gana a pulso nadie lo puede quitar
+Y lo que te dan de regalo tarde o temprano se va
+Diez mil personas mirando y yo no pienso temblar
+Si hoy me toca el momento, hoy me toca demostrar
 
 [Verse 2 - Male lead]
-Mi viejo sale a sudar
-y nunca lo oigo quejar
-Mi vieja sabe rezar
-y yo le debo el hogar
-Hoy no tengo qué mostrar
-pero tengo lealtad
-Y el que me quiera ayudar
-que me lo dé sin cobrar
+Del sur me traje la calma y las ganas de trabajar
+Aquí se aprende temprano que nada viene de más
+En la escuela me enseñaron que hay que estudiar y callar
+Pero en mi casa aprendí que también hay que luchar
+Lealtad pa'l que me escucha, respeto pa' mi lugar
+Al que me tiende la mano le devuelvo sin cobrar
+No quiero ser el más grande, solo quiero ser real
+Y que cuando me recuerden digan que supe cantar
 
 [Chorus - Male lead]
-Se gana, nunca se da
-lo que hay que saber guardar
-Con calma y sin apurar
-que el tiempo sabe pagar
+Lo que se gana a pulso nadie lo puede quitar
+Y lo que te dan de regalo tarde o temprano se va
+Diez mil personas mirando y yo no pienso temblar
+Si hoy me toca el momento, hoy me toca demostrar
 
 [Verse 3 - Male lead]
-Hay uno que vive de hablar
-pero no sabe mandar
-Jura en la plaza al hablar
-y se olvida al regresar
-Su nombre no hay que nombrar
-lo sabe todo el lugar
+Allá arriba hay uno que habla mucho sin pensar
+Jura con la mano al pecho y se le olvida al llegar
+Su nombre no lo menciono, lo sabe todo el lugar
+Se sentó en la silla grande sin saber qué es trabajar
+Yo solo canto mi parte, que lo escuche el que sepa escuchar
 
 [Final Chorus - Male lead]
-Se gana, nunca se da
-lo que hay que saber guardar
-Y el que no supo ganar
-la silla le va a pesar
+Lo que se gana a pulso nadie lo puede quitar
+Y el que subió sin ganarla, la silla le va a pesar
+Diez mil personas mirando y no me voy a callar
+Hoy me tocó el momento y ya nadie lo va a parar
