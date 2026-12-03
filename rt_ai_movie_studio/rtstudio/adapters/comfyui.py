@@ -99,7 +99,7 @@ class ComfyBackend(Backend):
         return r["name"]
 
     def run(self, kind, params, out_dir):
-        name = params.get("workflow") or WORKFLOW_FOR_KIND.get(kind)
+        name = params.get("workflow") or (self.s.video_workflow if kind == "video" else WORKFLOW_FOR_KIND.get(kind))
         if not name:
             raise BackendError(f"sin workflow para '{kind}'")
         values = {**self.s.comfy_models, "width": self.s.width, "height": self.s.height, "fps": self.s.fps, **params}

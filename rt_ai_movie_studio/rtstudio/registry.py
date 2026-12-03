@@ -1,9 +1,9 @@
-"""Catálogo de modelos candidatos. Las cifras de VRAM son ESTIMACIONES de partida (no medidas en esta
-sesión): se usan sólo para el control de concurrencia y deben calibrarse en la A40 real."""
+"""Catálogo de modelos candidatos. Vídeo: VRAM medida en la A40 (ver docs/VALIDACION_COMFYUI.md). Resto: ESTIMACIONES: se usan sólo para el control de concurrencia y deben calibrarse en la A40 real."""
 MODELS = {
     "image": {"family": "sdxl-anime", "vram_mb": 9000, "workflow": "image_anime_sdxl",
               "candidates": ["Animagine XL 4.0 (OpenRAIL++)", "Illustrious XL / NoobAI-XL (licencias propias; revisar)"]},
-    "video": {"family": "wan22", "vram_mb": 30000, "workflow": "video_wan22_i2v",
+    "video": {"family": "wan22", "vram_mb": 38000,  # MEDIDO en A40: pico 37,7 GB (Wan2.2 14B fp8 + LoRA, 832x480, 81 fotogramas)
+               "workflow": "video_wan22_i2v",
               "candidates": ["Wan 2.2 I2V A14B fp8 (Apache-2.0)", "Wan 2.2 TI2V 5B (Apache-2.0, menor VRAM)",
                              "LTX-Video (licencia propia, rápido)", "HunyuanVideo-I2V (licencia Tencent restringe regiones)"]},
     "tts": {"family": "tts", "vram_mb": 0, "candidates": ["Piper (MIT, CPU)", "Kokoro-82M (Apache-2.0, CPU/GPU)", "F5-TTS (clonación; licencia de pesos CC-BY-NC)"]},

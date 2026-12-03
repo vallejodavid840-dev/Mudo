@@ -37,6 +37,7 @@ class Settings:
     # --- backends: kind -> nombre ("comfyui" | "command" | "synthetic") ---
     backends: dict = field(default_factory=lambda: {
         "image": "comfyui", "video": "comfyui", "tts": "command", "music": "command", "sfx": "command"})
+    video_workflow: str = "video_wan22_i2v_lightning"   # o "video_wan22_i2v" (sin LoRA, 20 pasos, más lento)
     comfy_url: str = "http://127.0.0.1:8188"
     workflows_dir: Path = Path("workflows")
     comfy_models: dict = field(default_factory=lambda: {
@@ -44,7 +45,9 @@ class Settings:
         "wan_high": "Wan2.2/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
         "wan_low": "Wan2.2/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
         "wan_text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
-        "wan_vae": "wan_2.1_vae.safetensors"})
+        "wan_vae": "wan_2.1_vae.safetensors",
+        "wan_lora_high": "Wan2.2-Lightning/wan22_i2v_4steps_high_noise.safetensors",
+        "wan_lora_low": "Wan2.2-Lightning/wan22_i2v_4steps_low_noise.safetensors"})
     # plantillas de comando para audio (lista de argumentos, sin shell). Placeholders: {text} {out} {voice} {prompt} {duration}
     audio_commands: dict = field(default_factory=dict)
     # --- LLM (director y QC multimodal). La clave viene SOLO del entorno. ---
