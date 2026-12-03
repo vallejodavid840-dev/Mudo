@@ -18,6 +18,12 @@ def sh(c):
 
 
 def vram_used():
+    """MB usados en la GPU: nvidia-smi si existe; si no (p.ej. validando por HTTP), /system_stats de ComfyUI."""
+    try:
+        d = json.loads(_http(S.comfy_url + "/system_stats", timeout=10))["devices"][0]
+        return round((d["vram_total"] - d["vram_free"]) / 2**20)
+    except Exception:
+        pass
     try: return int(sh("nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits").splitlines()[0])
     except Exception: return None
 
@@ -37,9 +43,9 @@ def timed(fn):
     return res, err, {"seconds": round(time.time() - t, 1), "vram_base_mb": base, "vram_peak_mb": p.peak or None}
 
 
-ap = argparse.ArgumentParser(); ap.add_argument("--video", action="store_true"); ap.add_argument("--models-json", help="sobrescribe Settings.comfy_models")
+ap = argparse.ArgumentParser(); ap.add_argument("--video", action="store_true"); ap.add_argument("--img-size", default="1024x1024"); ap.add_argument("--models-json", help="sobrescribe Settings.comfy_models")
 a = ap.parse_args()
-s = Settings.load("data_validation")
+s = Settings.load("data_validation"); S = s
 if a.models_json: s.comfy_models.update(json.loads(a.models_json))
 s.workflows_dir = Path(__file__).parent / "workflows"
 R["system"] = {"gpu": sh("nvidia-smi --query-gpu=name,memory.total,memory.used,driver_version --format=csv,noheader"),
@@ -66,7 +72,7 @@ print(json.dumps({k: R[k] for k in ("system", "nodes_present", "models_installed
 img_ok = R["workflow_checks"][0]["ok"]
 if img_ok:
     f, err, m = timed(lambda: be.run("image", {"prompt": "anime, 1girl, silver hair, blue eyes, school uniform, cherry blossoms, masterpiece, best quality",
-                                               "negative": "lowres, bad anatomy, bad hands, text, watermark", "seed": 42, "width": 1024, "height": 1024}, OUT))
+                                               "negative": "lowres, bad anatomy, bad hands, text, watermark", "seed": 42, "width": int(a.img_size.split("x")[0]), "height": int(a.img_size.split("x")[1])}, OUT))
     R["image"] = {"file": str(f[0]) if f else None, "error": err, **m}
 else:
     R["image"] = {"skipped": "faltan nodos/modelos SDXL (ver workflow_checks)"}

@@ -38,9 +38,9 @@ class Settings:
     comfy_url: str = "http://127.0.0.1:8188"
     workflows_dir: Path = Path("workflows")
     comfy_models: dict = field(default_factory=lambda: {
-        "image_checkpoint": "animagine-xl-4.0.safetensors",
-        "wan_high": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
-        "wan_low": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+        "image_checkpoint": "SD1.5/AOM3A1_orangemixs.safetensors",
+        "wan_high": "Wan2.2/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+        "wan_low": "Wan2.2/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
         "wan_text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
         "wan_vae": "wan_2.1_vae.safetensors"})
     # plantillas de comando para audio (lista de argumentos, sin shell). Placeholders: {text} {out} {voice} {prompt} {duration}
