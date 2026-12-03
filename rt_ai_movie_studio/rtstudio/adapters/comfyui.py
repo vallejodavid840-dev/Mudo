@@ -5,7 +5,7 @@ import json, mimetypes, re, time, urllib.error, urllib.parse, urllib.request, uu
 from pathlib import Path
 from .base import Backend, BackendError
 
-WORKFLOW_FOR_KIND = {"image": "image_anime_sdxl", "video": "video_wan22_i2v"}
+WORKFLOW_FOR_KIND = {"image": "image_anime_sdxl", "video": "video_wan22_i2v", "music": "audio_music_acestep"}
 _PH = re.compile(r"\{\{(\w+)\}\}")
 
 

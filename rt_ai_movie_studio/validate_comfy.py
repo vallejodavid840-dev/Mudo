@@ -65,7 +65,7 @@ def options(cls, field):
     except Exception: return None
 R["models_installed"] = {"checkpoints": options("CheckpointLoaderSimple", "ckpt_name"), "unet": options("UNETLoader", "unet_name"),
                         "clip": options("CLIPLoader", "clip_name"), "vae": options("VAELoader", "vae_name"), "loras": options("LoraLoader", "lora_name")}
-R["workflow_checks"] = [be.check_workflow(n) for n in ("image_anime_sdxl", "video_wan22_i2v")]
+R["workflow_checks"] = [be.check_workflow(n) for n in ("image_anime_sdxl", "video_wan22_i2v", "video_wan22_i2v_lightning", "audio_music_acestep")]
 print(json.dumps({k: R[k] for k in ("system", "nodes_present", "models_installed", "workflow_checks")}, indent=2))
 
 # --- imagen real ---

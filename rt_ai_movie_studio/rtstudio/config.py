@@ -37,7 +37,7 @@ class Settings:
     qc_sample_fps: float = 8.0
     # --- backends: kind -> nombre ("comfyui" | "command" | "synthetic") ---
     backends: dict = field(default_factory=lambda: {
-        "image": "comfyui", "video": "comfyui", "tts": "command", "music": "command", "sfx": "command"})
+        "image": "comfyui", "video": "comfyui", "tts": "command", "music": "comfyui", "sfx": "command"})
     video_workflow: str = "video_wan22_i2v_lightning"   # o "video_wan22_i2v" (sin LoRA, 20 pasos, más lento)
     comfy_url: str = "http://127.0.0.1:8188"
     workflows_dir: Path = Path("workflows")
@@ -47,6 +47,7 @@ class Settings:
         "wan_low": "Wan2.2/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
         "wan_text_encoder": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
         "wan_vae": "wan_2.1_vae.safetensors",
+        "music_checkpoint": "ace_step_v1_3.5b.safetensors",
         "wan_lora_high": "Wan2.2-Lightning/wan22_i2v_4steps_high_noise.safetensors",
         "wan_lora_low": "Wan2.2-Lightning/wan22_i2v_4steps_low_noise.safetensors"})
     # plantillas de comando para audio (lista de argumentos, sin shell). Placeholders: {text} {out} {voice} {prompt} {duration}
